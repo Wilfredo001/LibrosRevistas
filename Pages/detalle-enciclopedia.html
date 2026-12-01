@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Enciclopedia - Unidades CSS</title>
+    <link rel="stylesheet" href="../css/enciclopedias.css">
+    
+    <style>
+        /* ===== CSS - VALUES: LENGTHS (ABSOLUTAS Y RELATIVAS) ===== */
+        .seccion-unidades {
+            padding: 2rem 1rem;
+            background-color: #f5efe6;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            border: 1px solid #d7ccc8;
+        }
+
+        .caja-unidad {
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            border: 1px solid #333;
+            text-align: center;
+            padding: 5px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        /* Unidades Absolutas */
+        .px { width: 300px; height: 50px; background-color: #e74c3c; }
+        .pt { width: 200pt; height: 40pt; background-color: #c0392b; }
+        .pc { width: 15pc; height: 3pc; background-color: #962d22; }
+
+        /* Unidades Relativas */
+        .rem { width: 15rem; height: 4rem; background-color: #2ecc71; }
+        .em { width: 10em; height: 3em; background-color: #27ae60; }
+        .vw { width: 40vw; height: 50px; background-color: #3498db; }
+        .vh { width: 200px; height: 10vh; background-color: #2980b9; }
+        .vmin { width: 25vmin; height: 25vmin; background-color: #8e44ad; }
+        .ch { width: 20ch; height: 50px; background-color: #f39c12; }
+        .ex { width: 100px; height: 8ex; background-color: #d35400; }
+
+        /* ===== TEMAS DESTACADOS (GRID) ===== */
+        .grid-temas {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .tema-card {
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #f5efe6;
+            border: 1px solid #d7ccc8;
+        }
+        .tema-card .tema-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 10px auto;
+        }
+        .tema-card h3 {
+            color: #3e2723;
+            font-size: 16px;
+            margin: 5px 0;
+        }
+        .tema-card p {
+            color: #5d4037;
+            font-size: 13px;
+            margin: 3px 0;
+        }
+        .tema-card p strong {
+            color: #8d6e63;
+        }
+        .tema-card .tema-descripcion {
+            color: #8d6e63;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+
+        /* ===== SUSCRIPCIÓN ===== */
+        #suscripcion {
+            background-color: #ffffff;
+            color: #3e2723;
+            padding: 20px 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        #suscripcion h2 {
+            color: #5d4037;
+        }
+        fieldset {
+            border: 2px solid #8d6e63;
+            background-color: #f5efe6;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin: 10px 0;
+        }
+        legend {
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 5px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"] {
+            border: 1px solid #d7ccc8;
+            background-color: #ffffff;
+            color: #3e2723;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        input[type="submit"] {
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 10px 40px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        input[type="submit"]:hover {
+            background-color: #5d4037;
+        }
+
+        .volver-btn {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .volver-btn a {
+            display: inline-block;
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .volver-btn a:hover {
+            background-color: #5d4037;
+        }
+
+        /* ===== MEDIA QUERIES ===== */
+        @media screen and (max-width: 768px) {
+            .grid-temas { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media screen and (max-width: 480px) {
+            .grid-temas { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <span class="logo-titulo" style="color: #f5efe6; font-size: 28px; font-weight: bold;">ENCYCLOPEDIA<span style="color: #a1887f;">.</span>com</span>
+        
+    </nav>
+
+    <!-- Contenido de la página de detalles -->
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+        <!-- ===== TEMAS DESTACADOS (Movido desde enciclopedias.html) ===== -->
+        <div id="temas" style="padding: 20px 0;">
+            <h2 style="color: #5d4037; font-size: 22px; margin-bottom: 20px;">📖 Temas destacados</h2>
+            <div class="grid-temas">
+                <div class="tema-card">
+                    <img src="../imagenes/imagen1.png" alt="Impuestos" class="tema-img">
+                    <h3>Impuestos</h3>
+                    <p><strong>Impuesto Sobre La Renta</strong></p>
+                    <p class="tema-descripcion">evaluación del impuesto sobre la renta que grava los ingresos...</p>
+                </div>
+                <div class="tema-card">
+                    <img src="../imagenes/imagen2.png" alt="Patología" class="tema-img">
+                    <h3>Patología</h3>
+                    <p><strong>Autismo</strong></p>
+                    <p class="tema-descripcion">autismo, discapacidad del desarrollo resultante de un trastorno neurológico...</p>
+                </div>
+                <div class="tema-card">
+                    <img src="../imagenes/imagen3.png" alt="Budismo" class="tema-img">
+                    <h3>Budismo</h3>
+                    <p><strong>Budismo De La Tierra Pura</strong></p>
+                    <p class="tema-descripcion">Budismo de la Tierra Pura o Amidismo, secta devocional del...</p>
+                </div>
+                <div class="tema-card">
+                    <img src="../imagenes/imagen4.png" alt="Estados Unidos Historia" class="tema-img">
+                    <h3>Estados Unidos Historia</h3>
+                    <p><strong>Fiesta Del Té De Boston</strong></p>
+                    <p class="tema-descripcion">Fiesta del Té de Boston 1773.</p>
+                </div>
+                <div class="tema-card">
+                    <img src="../imagenes/imagen5.png" alt="Exploradores" class="tema-img">
+                    <h3>Exploradores, viajeros y conquistadores</h3>
+                    <p><strong>Hernán Cortés</strong></p>
+                    <p class="tema-descripcion">Hernán Cortés o Hernando Cortez, 1485-1547, conquistador español,...</p>
+                </div>
+                <div class="tema-card">
+                    <img src="../imagenes/imagen6.png" alt="Geografía física" class="tema-img">
+                    <h3>Geografía física francesa y del Benelux</h3>
+                    <p><strong>Pirineos</strong></p>
+                    <p class="tema-descripcion">Pirineos, Span. Pirineos, P.</p>
+                </div>
+            </div>
+        </div>
+
+        <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 20px 0;">
+
+        <!-- ===== SUSCRIPCIÓN (Movido desde enciclopedias.html) ===== -->
+        <div id="suscripcion">
+            <h2>📧 SUSCRIBETE A NUESTRA NEWSLETTER</h2>
+            <p>Registrate con tu direccion de correo electronico para recibir noticias y actualizaciones.</p>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Datos de suscripción</legend>
+                    <p>Nombres: <input type="text" name="nombre" size="30" placeholder="Nombres" required></p>
+                    <p>Apellidos: <input type="text" name="apellidos" size="40" placeholder="Apellidos"></p>
+                    <p>Email: <input type="email" name="email" size="35" placeholder="@email.com"></p>
+                </fieldset>
+                <p><input type="submit" value="SIGN UP"></p>
+                <p><small>Respetamos su privacidad.</small></p>
+            </form>
+        </div>
+
+        <!-- Botón para volver -->
+        <div class="volver-btn">
+            <a href="enciclopedias.html">⬅ Volver a la Enciclopedia</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" style="padding: 30px 20px; text-align: center; background-color: #3e2723; color: #e8dcca;">
+        <div class="footer-contenedor" style="max-width: 1200px; margin: 0 auto;">
+            <div class="footer-enlaces" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 15px 25px; margin-bottom: 20px;">
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold; color: #d7ccc8;">Preguntas frecuentes</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold; color: #d7ccc8;">Contáctanos</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold; color: #d7ccc8;">Privacidad</a>
+            </div>
+            <p class="footer-copyright" style="font-size: 12px; margin-top: 10px;"><strong>© 2026 Encyclopædia.com</strong> | Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

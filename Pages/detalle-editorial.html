@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Editorial - Más Vendidos y Suscripción</title>
+    <link rel="stylesheet" href="../css/editoriales.css">
+    
+    <style>
+        /* ===== MÁS VENDIDOS (GRID) ===== */
+        .grid-libros {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 15px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+        .libro-card {
+            text-align: center;
+            padding: 15px 10px;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 8px;
+            border: 1px solid #d7ccc8;
+            max-width: 200px;
+            margin: 0 auto;
+        }
+        .libro-card .img-libro {
+            width: 100px;
+            height: auto;
+            display: block;
+            margin: 0 auto 10px auto;
+            border-radius: 4px;
+        }
+        .libro-card .nombre-libro {
+            font-weight: bold;
+            color: #3e2723;
+            font-size: 14px;
+            margin: 5px 0;
+        }
+        .libro-card .autor-libro {
+            color: #5d4037;
+            font-size: 12px;
+            margin: 3px 0;
+        }
+        .libro-card .genero-tabla {
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10px;
+            display: inline-block;
+            margin: 5px 0 8px 0;
+        }
+
+        /* ===== SUSCRIPCIÓN ===== */
+        #suscripcion {
+            background-color: #ffffff;
+            color: #3e2723;
+            padding: 20px 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        #suscripcion h2 {
+            color: #5d4037;
+        }
+        fieldset {
+            border: 2px solid #8d6e63;
+            background-color: #f5efe6;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin: 10px 0;
+        }
+        legend {
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 5px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], input[type="number"] {
+            border: 1px solid #d7ccc8;
+            background-color: #ffffff;
+            color: #3e2723;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        input[type="submit"] {
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 10px 40px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        input[type="submit"]:hover {
+            background-color: #5d4037;
+        }
+        input[type="reset"] {
+            background-color: #7f8c8d;
+            color: #ffffff;
+            padding: 10px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        input[type="reset"]:hover {
+            background-color: #6c7a7a;
+        }
+
+        .volver-btn {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .volver-btn a {
+            display: inline-block;
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .volver-btn a:hover {
+            background-color: #5d4037;
+        }
+
+        /* ===== MEDIA QUERIES ===== */
+        @media screen and (max-width: 1024px) {
+            .grid-libros { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media screen and (max-width: 768px) {
+            .grid-libros { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media screen and (max-width: 480px) {
+            .grid-libros { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <span class="logo-titulo" style="color: #f5efe6; font-size: 28px; font-weight: bold;">PLANETA<span style="color: #a1887f;">.</span>libros</span>
+
+    </nav>
+
+    <!-- Contenido de la página de detalles -->
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+        
+        <!-- ===== MÁS VENDIDOS (Movido desde editoriales.html) ===== -->
+        <div id="mas-vendidos" style="padding: 20px 0;">
+            <h2 style="color: #5d4037; font-size: 22px; margin-bottom: 20px;">🏆 Los libros más leídos</h2>
+            <div class="grid-libros">
+                <div class="libro-card">
+                    <img src="../imagenes/libro1.png" alt="Libro 1" class="img-libro">
+                    <p class="nombre-libro">Disney. Alas de estrella</p>
+                    <p class="autor-libro">Allison Saft</p>
+                    <p><span class="genero-tabla">JUVENIL</span></p>
+                    <input type="button" class="btn-comprar-tabla" value="Comprar">
+                </div>
+                <div class="libro-card">
+                    <img src="../imagenes/libro2.png" alt="Libro 2" class="img-libro">
+                    <p class="nombre-libro">Villanos. La más bella</p>
+                    <p class="autor-libro">Disney</p>
+                    <p><span class="genero-tabla">INFANTIL</span></p>
+                    <input type="button" class="btn-comprar-tabla" value="Comprar">
+                </div>
+                <div class="libro-card">
+                    <img src="../imagenes/libro3.png" alt="Libro 3" class="img-libro">
+                    <p class="nombre-libro">El arte de ser nosotros</p>
+                    <p class="autor-libro">Inma Rubiales</p>
+                    <p><span class="genero-tabla">JUVENIL</span></p>
+                    <input type="button" class="btn-comprar-tabla" value="Comprar">
+                </div>
+                <div class="libro-card">
+                    <img src="../imagenes/libro4.png" alt="Libro 4" class="img-libro">
+                    <p class="nombre-libro">Un amigo gratis</p>
+                    <p class="autor-libro">Gilraen Eárfalas</p>
+                    <p><span class="genero-tabla">JUVENIL</span></p>
+                    <input type="button" class="btn-comprar-tabla" value="Comprar">
+                </div>
+                <div class="libro-card">
+                    <img src="../imagenes/libro5.png" alt="Libro 5" class="img-libro">
+                    <p class="nombre-libro">No me llamas loca</p>
+                    <p class="autor-libro">Gilraen Eárfalas</p>
+                    <p><span class="genero-tabla">NOVELA ROMÁNTICA</span></p>
+                    <input type="button" class="btn-comprar-tabla" value="Comprar">
+                </div>
+                <div class="libro-card">
+                    <img src="../imagenes/libro6.png" alt="Libro 6" class="img-libro">
+                    <p class="nombre-libro">Villanos. Un corazón roto</p>
+                    <p class="autor-libro">Disney</p>
+                    <p><span class="genero-tabla">JUVENIL</span></p>
+                    <input type="button" class="btn-comprar-tabla" value="Comprar">
+                </div>
+            </div>
+        </div>
+
+        <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 20px 0;">
+
+        <!-- ===== SUSCRIPCIÓN (Movido desde editoriales.html) ===== -->
+        <div id="suscripcion">
+            <h2>📝 Suscríbete a nuestro boletín</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <p>Nombre: <input type="text" name="nombre" size="30" placeholder="Escribe tu nombre" required></p>
+                    <p>Apellidos: <input type="text" name="apellidos" size="40" placeholder="Escribe tus apellidos"></p>
+                    <p>Email: <input type="email" name="email" size="35" placeholder="ejemplo@correo.com"></p>
+                    <p>Edad: <input type="number" name="edad" min="18" size="10"></p>
+                    <p>Sexo:
+                        <input type="radio" name="hm" value="h" required> Hombre
+                        <input type="radio" name="hm" value="m" required> Mujer
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Preferencias literarias</legend>
+                    <p>Género favorito: <input type="text" name="genero" size="25" placeholder="ej. novela, poesía, autoayuda"></p>
+                    <p>Editorial favorita: <input type="text" name="editorial" size="25" placeholder="ej. Planeta, Diana"></p>
+                </fieldset>
+                <p>
+                    <input type="submit" value="Suscribirme">
+                    <input type="reset" value="Borrar datos">
+                    <input type="submit" value="Enviar">
+                </p>
+            </form>
+        </div>
+
+        <!-- Botón para volver -->
+        <div class="volver-btn">
+            <a href="editoriales.html">⬅ Volver a Editoriales</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" style="padding: 30px 20px; text-align: center; background-color: #3e2723; color: #e8dcca;">
+        <div class="footer-contenedor" style="max-width: 1200px; margin: 0 auto;">
+            <div class="footer-enlaces" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 15px 25px; margin-bottom: 20px;">
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold; color: #d7ccc8;">Libros</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold; color: #d7ccc8;">Más vendidos</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold; color: #d7ccc8;">Recomendados</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold; color: #d7ccc8;">Editoriales</a>
+            </div>
+            <p class="footer-copyright" style="font-size: 12px; margin-top: 10px;"><strong>© 2026 Planeta de Libros Perú</strong> | Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

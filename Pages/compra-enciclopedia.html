@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprar Enciclopedias - Encyclopædia</title>
+    <link rel="stylesheet" href="../css/enciclopedias.css">
+    <link rel="stylesheet" href="../css/compra-enciclopedia.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header id="header-diccionario">
+        <div class="header-contenido">
+            <img src="../Img/icono/libroHeader.png" alt="Logo Encyclopedia" class="logo-header">
+            <div class="header-texto">
+                <p class="idioma">LENGUA ESPAÑOLA</p>
+                <h1>Enciclopedias Premium</h1>
+                <p class="subtitulo">Tienda Oficial</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== NAVBAR CON MENÚ HAMBURGUESA ===== -->
+    <nav class="navbar">
+        <div class="menu-hamburguesa" id="btn-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul id="menu-principal">
+            <li><a href="enciclopedias.html">Inicio</a></li>
+            <li><a href="enciclopedias.html#seccion-picks">Selecciones</a></li>
+            <li><a href="enciclopedias.html#usuarios">Usuarios</a></li>
+            <li><a href="compra-enciclopedia.html" style="color: #ff6b35;">Comprar</a></li>
+            <li><a href="detalle-enciclopedia.html">Suscríbete</a></li>
+        </ul>
+        
+        <div class="carrito-icono" id="btn-carrito">
+            🛒 <span id="contador-carrito">0</span>
+        </div>
+    </nav>
+
+    <!-- ===== CONTENIDO PRINCIPAL ===== -->
+    <div class="container" style="max-width: 1200px; margin: 20px auto; padding: 0 20px;">
+        
+        <h2 class="titulo-tienda">📖 Tienda de Enciclopedias</h2>
+        <p style="text-align: center; color: #5d4037; margin-bottom: 20px;">Adquiere acceso a nuestras obras de consulta más completas.</p>
+
+        <!-- ===== BUSCADOR CON ATRIBUTOS HTML ===== -->
+        <div class="buscador-container" style="max-width: 600px; margin: 0 auto 30px auto; background: #fff; padding: 15px; border-radius: 8px; border: 1px solid #d7ccc8; text-align: center;">
+            <label for="input-buscador" style="font-weight: bold; color: #5d4037; display: block; margin-bottom: 10px;">🔍 Buscar Enciclopedia:</label>
+            <input type="text" id="input-buscador" name="buscador" placeholder="Escribe el tema (ej. Historia)..." style="width: 70%; padding: 10px; border: 1px solid #8d6e63; border-radius: 5px;">
+            <input type="button" id="btn-buscar" value="Buscar" style="background: #8d6e63; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; margin-left: 5px;">
+            
+            <div id="resultado-busqueda" style="margin-top: 10px; font-size: 13px; color: #28a745; font-weight: bold; min-height: 20px;"></div>
+        </div>
+        <!-- ===== FIN DEL BUSCADOR ===== -->
+
+        <!-- Grid de Productos -->
+        <div class="grid-tienda" id="lista-productos">
+            
+            <!-- Producto 1 -->
+            <div class="producto-card">
+                <img src="../imagenes/imagen1.png" alt="Impuestos" class="producto-img">
+                <h3>Enciclopedia de Impuestos</h3>
+                <p class="producto-precio">S/ 120.00</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('Enciclopedia de Impuestos', 120)">Añadir al carrito</button>
+                <button class="btn-detalle" onclick="abrirModal(this)">Ver detalles</button>
+                <div class="info-oculta" style="display: none;">
+                    <p>Evaluación completa del impuesto sobre la renta que grava los ingresos.</p>
+                    <p><strong>Tema:</strong> Impuesto Sobre La Renta</p>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="producto-card">
+                <img src="../imagenes/imagen2.png" alt="Patología" class="producto-img">
+                <h3>Enciclopedia de Patología</h3>
+                <p class="producto-precio">S/ 150.00</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('Enciclopedia de Patología', 150)">Añadir al carrito</button>
+                <button class="btn-detalle" onclick="abrirModal(this)">Ver detalles</button>
+                <div class="info-oculta" style="display: none;">
+                    <p>Estudio sobre el autismo, discapacidad del desarrollo resultante de un trastorno neurológico.</p>
+                    <p><strong>Tema:</strong> Autismo</p>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="producto-card">
+                <img src="../imagenes/imagen4.png" alt="Historia" class="producto-img">
+                <h3>Historia Universal</h3>
+                <p class="producto-precio">S/ 180.00</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('Historia Universal', 180)">Añadir al carrito</button>
+                <button class="btn-detalle" onclick="abrirModal(this)">Ver detalles</button>
+                <div class="info-oculta" style="display: none;">
+                    <p>Un recorrido por los eventos más importantes de la humanidad, desde la Fiesta del Té de Boston hasta hoy.</p>
+                    <p><strong>Tema:</strong> Estados Unidos Historia</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ===== CARRUSEL RECOMENDADOS ===== -->
+        <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 40px 0;">
+        <h2 class="titulo-tienda">⭐ Obras Recomendadas</h2>
+        
+        <div class="carrusel-dom-container">
+            <button class="btn-nav" onclick="moverCarrusel('anterior')">◀</button>
+            <div class="carrusel-dom" id="carrusel-recomendados">
+                <div class="recomendado-card">Budismo</div>
+                <div class="recomendado-card">Geografía Física</div>
+                <div class="recomendado-card">Exploradores</div>
+                <div class="recomendado-card">Diccionario RAE</div>
+            </div>
+            <button class="btn-nav" onclick="moverCarrusel('siguiente')">▶</button>
+        </div>
+
+    </div>
+
+    <!-- ===== VENTANA MODAL ===== -->
+    <div id="mi-modal" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
+            <h2 id="modal-titulo">Título de la Obra</h2>
+            <img id="modal-imagen" src="" alt="Portada" class="modal-img">
+            <div id="modal-descripcion"></div>
+            <button class="btn-agregar" style="margin-top: 15px; width: 100%;" onclick="cerrarModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- ===== PANEL DEL CARRITO ===== -->
+    <div id="panel-carrito" class="panel-carrito">
+        <div class="panel-header">
+            <h3>Tu Carrito</h3>
+            <span class="cerrar-carrito" onclick="toggleCarrito()">&times;</span>
+        </div>
+        <div id="lista-carrito" class="panel-body">
+            <p style="text-align: center; color: #888;">El carrito está vacío.</p>
+        </div>
+        <div class="panel-footer">
+            <p><strong>Total: S/ <span id="total-carrito">0.00</span></strong></p>
+            <button class="btn-agregar" style="width: 100%;" onclick="procesarPago()">Pagar ahora</button>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <div class="footer-contenedor">
+            <div class="footer-enlaces">
+                <a href="enciclopedias.html">Inicio</a>
+                <a href="compra-enciclopedia.html">Comprar</a>
+                <a href="detalle-enciclopedia.html">Suscríbete</a>
+            </div>
+            <p class="footer-copyright"><strong>© 2026 Encyclopædia.com</strong> | Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/compra-enciclopedia.js"></script>
+</body>
+</html>

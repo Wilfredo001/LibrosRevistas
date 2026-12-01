@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Libros y Revistas: descubre lecturas y recibe atención para tus consultas.">
+    <link rel="stylesheet" href="../CSS/centroAtencion.css">
+    <title>Centro de atención al lector | Libros y Revistas</title>
+    <script src="../JS/centroAtencion.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="encabezado">
+            <div class="marca">
+                <img src="../Img/icono/libroHeader.png" alt="Icono de libros" class="logo">
+                <p class="pequeno">LIBROS Y REVISTAS</p>
+            </div>
+            <h1>Centro de atención al lector</h1>
+            <p>Consultas, reclamos y sugerencias para nuestros lectores.</p>
+        </div>
+    </header>
+
+    <nav class="mainNav">
+        <button class="menuToggle" id="menuToggle" type="button" aria-expanded="false"
+            aria-controls="navLinks">Menú</button>
+        <div class="navLinks" id="navLinks">
+            <a href="Librerias.html">Inicio</a>
+            <a href="libros.html">Libros</a>
+            <a href="diccionario.html">Diccionario</a>
+            <a href="editoriales.html">Editoriales</a>
+            <a href="enciclopedias.html">Enciclopedias</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Portada: composición asimétrica con Grid y espacio reservado para fotografía. -->
+        <section class="attentionHero">
+            <div>
+                <p class="eyebrow">ESTAMOS PARA ESCUCHARTE</p>
+                <h2>Tu experiencia también nos ayuda a mejorar</h2>
+                <p>Este espacio reúne los canales de atención para resolver dudas, recibir sugerencias y dar seguimiento
+                    a tus consultas.</p><a class="mainButton" href="#contactForm">Enviar una consulta</a>
+            </div>
+            <div class="attentionHeroImage imagePlaceholde">
+                <img id="img">
+            </div>
+        </section>
+
+        <!-- Accesos de atención: tarjetas con Grid Layout. -->
+        <section class="attentionOptions sectionWrap">
+            <div class="sectionHeading">
+                <div>
+                    <p class="eyebrow">¿CÓMO PODEMOS AYUDARTE?</p>
+                    <h2>Elige el tipo de atención</h2>
+                </div>
+                <p>Selecciona una opción y completa el formulario correspondiente.</p>
+            </div>
+            <div class="optionGrid">
+                <article class="optionCard"><span class="optionNumber">01</span>
+                    <h3>Consultas</h3>
+                    <p>Preguntas sobre libros, pedidos, disponibilidad o información general.</p><a href="#contactForm"
+                        data-topic="Consulta">Realizar consulta</a>
+                </article>
+                <article class="optionCard"><span class="optionNumber">02</span>
+                    <h3>Reclamos</h3>
+                    <p>Comunica un inconveniente para que pueda ser revisado por el equipo.</p><a href="#contactForm"
+                        data-topic="Reclamo">Registrar reclamo</a>
+                </article>
+                <article class="optionCard"><span class="optionNumber">03</span>
+                    <h3>Sugerencias</h3>
+                    <p>Comparte ideas para mejorar el catálogo y la experiencia de lectura.</p><a href="#contactForm"
+                        data-topic="Sugerencia">Enviar sugerencia</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Formulario: campos HTML y validación mediante JavaScript y DOM. -->
+        <section class="contactSection" id="contactForm">
+            <div class="sectionWrap contactLayout">
+                <div class="contactIntro">
+                    <p class="eyebrow">FORMULARIO DE ATENCIÓN</p>
+                    <h2>Cuéntanos qué necesitas</h2>
+                    <p>Completa tus datos y describe tu solicitud. Los campos marcados son obligatorios.</p>
+                    <div class="contactNote"><strong>Antes de enviar</strong>
+                        <p>Revisa que tu correo esté escrito correctamente y que el mensaje incluya los detalles
+                            necesarios.</p>
+                    </div>
+                </div>
+                <form class="attentionForm" id="attentionForm" novalidate>
+                    <div class="formGroup"><label for="readerName">Nombre completo</label><input type="text"
+                            id="readerName" name="readerName" placeholder="Escribe tu nombre" required></div>
+                    <div class="formRow">
+                        <div class="formGroup"><label for="readerEmail">Correo electrónico</label><input type="email"
+                                id="readerEmail" name="readerEmail" placeholder="nombre@correo.com" required></div>
+                        <div class="formGroup"><label for="readerPhone">Teléfono</label><input type="tel"
+                                id="readerPhone" name="readerPhone" placeholder="Número de contacto"></div>
+                    </div>
+                    <div class="formRow">
+                        <div class="formGroup"><label for="requestType">Tipo de solicitud</label><select
+                                id="requestType" name="requestType" required>
+                                <option value="">Selecciona una opción</option>
+                                <option>Consulta</option>
+                                <option>Reclamo</option>
+                                <option>Sugerencia</option>
+                                <option>Otro</option>
+                            </select></div>
+                        <div class="formGroup"><label for="requestSubject">Asunto</label><input type="text"
+                                id="requestSubject" name="requestSubject" placeholder="Asunto de tu mensaje" required>
+                        </div>
+                    </div>
+                    <div class="formGroup"><label for="requestMessage">Descripción</label><textarea id="requestMessage"
+                            name="requestMessage" rows="5" placeholder="Describe tu solicitud con detalle"
+                            required></textarea></div>
+                    <label class="checkLine"><input type="checkbox" id="acceptData"> Confirmo que los datos ingresados
+                        son correctos.</label>
+                    <p class="formFeedback" id="formFeedback" aria-live="polite"></p>
+                    <div class="formButtons"><button class="mainButton" type="submit">Enviar solicitud</button><button
+                            class="outlineButton" type="reset">Limpiar formulario</button></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Consulta de seguimiento: arreglo bidimensional y estructuras de decisión. -->
+        <section class="trackingSection sectionWrap">
+            <div class="trackingText">
+                <p class="eyebrow">SEGUIMIENTO</p>
+                <h2>Consulta el estado de una solicitud</h2>
+                <p>Utiliza el código de ejemplo que aparece al registrar el formulario. En este prototipo los datos se
+                    conservan solo mientras la página permanece abierta.</p>
+            </div>
+            <div class="trackingBox"><label for="trackingCode">Código de solicitud</label>
+                <div class="trackingControls"><input type="text" id="trackingCode" placeholder="Ej. LR-1001"><button
+                        class="mainButton" id="checkTracking" type="button">Consultar estado</button></div>
+                <p id="trackingResult" aria-live="polite">Aquí aparecerá el resultado de tu consulta.</p>
+            </div>
+        </section>
+
+        <!-- Preguntas frecuentes: contenido desplegable con eventos JavaScript. -->
+        <section class="faqSection">
+            <div class="sectionWrap">
+                <p class="eyebrow">RESPUESTAS RÁPIDAS</p>
+                <h2>Preguntas frecuentes</h2>
+                <div class="faqList">
+                    <article class="faqItem"><button type="button" class="faqQuestion">¿Cómo puedo consultar por un
+                            libro?<span>+</span></button>
+                        <p class="faqAnswer">Envía una consulta indicando el título, autor o tema del libro que buscas.
+                        </p>
+                    </article>
+                    <article class="faqItem"><button type="button" class="faqQuestion">¿Puedo enviar una
+                            sugerencia?<span>+</span></button>
+                        <p class="faqAnswer">Sí. Selecciona “Sugerencia” en el formulario y explica tu propuesta.</p>
+                    </article>
+                    <article class="faqItem"><button type="button" class="faqQuestion">¿Cómo registro un
+                            reclamo?<span>+</span></button>
+                        <p class="faqAnswer">Selecciona “Reclamo”, describe el inconveniente y proporciona un medio de
+                            contacto.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Acciones de navegación del navegador solicitadas en el avance de JavaScript. -->
+        <section class="navigationTools sectionWrap">
+            <div>
+                <p class="eyebrow">NAVEGACIÓN DEL SITIO</p>
+                <h2>Continúa explorando</h2>
+                <p>Estos controles utilizan propiedades de navegación del navegador.</p>
+            </div>
+            <div class="navigationButtons"><button class="outlineButton" id="askTopic" type="button">Buscar tema de
+                    lectura</button><button class="outlineButton" id="goBack" type="button">Página
+                    anterior</button><button class="outlineButton" id="goForward" type="button">Página
+                    siguiente</button><button class="mainButton" id="reloadPage" type="button">Actualizar
+                    página</button><a class="mainButton" href="libreriasVirtuales.html">Volver a librerías virtuales</a>
+            </div>
+        </section>
+
+        <!-- Ventana flotante de confirmación creada sin frameworks externos. -->
+        <div class="successOverlay" id="successOverlay" aria-hidden="true">
+            <div class="successDialog" role="dialog" aria-modal="true" aria-labelledby="successTitle"><button
+                    class="dialogClose" id="closeSuccess" type="button" aria-label="Cerrar ventana">×</button>
+                <p class="eyebrow">SOLICITUD REGISTRADA</p>
+                <h2 id="successTitle">Gracias por escribirnos</h2>
+                <p id="successMessage"></p><button class="mainButton" id="acceptSuccess"
+                    type="button">Entendido</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="pie fondoimg borderDiv">
+            <section>
+                <h2>Sobre Nosotros</h2>
+                <hr>
+                <p>
+                    Somos estudiantes de la Universidad Tecnológica del Perú
+                    de la carrera de Ingeniería en Sistemas e Informática y
+                    de Software.
+                </p>
+            </section>
+            <section>
+                <h2>Suscríbete</h2>
+                <ul>
+                    <li><a href="">Facebook</a></li>
+                    <li><a href="">Instagram</a></li>
+                    <li><a href="">TikTok</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>Contacto</h2>
+                <ul>
+                    <li><a href="">WhatsApp</a></li>
+                    <li><a href="">LibreriaRevistas@gmail.com</a></li>
+                </ul>
+            </section>
+        </div>
+    </footer>
+</body>
+
+</html>

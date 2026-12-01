@@ -1,0 +1,209 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f5f1eb;
+color: #333333;
+}
+
+header {
+background-color: #654321;
+color: white;
+text-align: center;
+padding: 45px 20px;
+}
+
+.encabezado {
+max-width: 850px;
+margin: auto;
+}
+
+.encabezado h1 {
+font-size: 40px;
+margin: 10px 0;
+}
+
+.encabezado p {
+font-size: 18px;
+}
+
+.pequeno {
+font-size: 14px !important;
+letter-spacing: 3px;
+}
+
+nav {
+background-color: #30231d;
+text-align: center;
+padding: 16px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 18px;
+padding: 8px;
+}
+
+nav a:hover {
+background-color: #654321;
+}
+
+.inicio {
+background-color: #eadfd2;
+text-align: center;
+padding: 60px 20px;
+}
+
+.texto-inicio {
+max-width: 800px;
+margin: auto;
+}
+
+.texto-inicio h2 {
+color: #654321;
+font-size: 30px;
+}
+
+.texto-inicio p {
+line-height: 1.7;
+}
+
+.boton {
+display: inline-block;
+background-color: #654321;
+color: white;
+text-decoration: none;
+padding: 12px 25px;
+margin-top: 15px;
+}
+
+.seccion,
+.curiosidad {
+padding: 55px 50px;
+}
+
+.seccion h2,
+.historia h2,
+.curiosidad h2 {
+text-align: center;
+color: #654321;
+font-size: 30px;
+}
+
+.contenido {
+max-width: 900px;
+margin: 35px auto;
+display: flex;
+gap: 30px;
+}
+
+.texto {
+background-color: white;
+padding: 25px;
+width: 60%;
+box-shadow: 0 4px 10px #c9c1ba;
+}
+
+.texto p,
+.dato p,
+.contenido-tarjeta p {
+line-height: 1.7;
+}
+
+.dato {
+background-color: #654321;
+color: white;
+padding: 25px;
+width: 40%;
+}
+
+.historia {
+background-color: #e8e0d7;
+padding: 55px 50px;
+}
+
+.descripcion {
+text-align: center;
+max-width: 750px;
+margin: 0 auto 35px auto;
+line-height: 1.6;
+}
+
+.contenedor {
+display: flex;
+justify-content: center;
+gap: 30px;
+}
+
+.tarjeta {
+background-color: white;
+width: 350px;
+overflow: hidden;
+box-shadow: 0 4px 10px #c9c1ba;
+}
+
+.tarjeta img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+}
+
+.contenido-tarjeta {
+padding: 22px;
+}
+
+.contenido-tarjeta h3 {
+color: #654321;
+font-size: 22px;
+}
+
+.tarjetas-pequenas {
+display: flex;
+justify-content: center;
+gap: 25px;
+margin-top: 35px;
+}
+
+.tarjetas-pequenas div {
+background-color: white;
+width: 230px;
+padding: 22px;
+text-align: center;
+border: 1px solid #d7dadd;
+}
+
+.tarjetas-pequenas h3 {
+color: #654321;
+}
+
+footer {
+background-color: #30231d;
+color: white;
+text-align: center;
+padding: 25px;
+}
+
+.copyright {
+font-size: 13px;
+color: #cfc7c1;
+}
+
+
+.ruta-siguiente {
+    text-align: center;
+    padding: 42px 20px;
+    background-color: #eadfd2;
+}
+
+.ruta-siguiente p {
+    margin: 0 0 15px;
+    color: #765536;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.ruta-siguiente .boton {
+    display: inline-block;
+    text-decoration: none;
+}

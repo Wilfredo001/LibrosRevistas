@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encyclopedia.com - Enciclopedias</title>
+    <link rel="stylesheet" href="../css/enciclopedias.css">
+</head>
+<body>
+
+    <!-- ===== NUEVO HEADER TIPO DICCIONARIO CON LOGO ===== -->
+    <header id="header-diccionario">
+        <div class="header-contenido">
+            <img src="../Img/icono/libroHeader.png" alt="Logo Encyclopedia" class="logo-header">
+            <div class="header-texto">
+                <p class="idioma">LENGUA ESPAÑOLA</p>
+                <h1>Diccionario de la Lengua Española</h1>
+                <p class="subtitulo">Una herramienta para conocer las palabras de nuestro idioma</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="Librerias.html">Inicio</a></li>
+            <li><a href="#seccion-picks">Selecciones</a></li>
+            <li>
+                <a href="#">Temas ▼</a>
+                <ul class="submenu">
+                    <li><a href="detalle-enciclopedia.html">Impuestos</a></li>
+                    <li><a href="detalle-enciclopedia.html">Patología</a></li>
+                    <li><a href="detalle-enciclopedia.html">Budismo</a></li>
+                    <li><a href="detalle-enciclopedia.html">Historia</a></li>
+                </ul>
+            </li>
+            <li><a href="#usuarios">Usuarios</a></li>
+            <li><a href="compra-enciclopedia.html">Compra</a></li>
+            <li><a href="detalle-enciclopedia.html">Suscríbete</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== SECCIÓN DE BIENVENIDA ===== -->
+    <div id="bienvenida" style="text-align: center; padding: 50px 20px; background-color: #f5efe6;">
+        <h2 style="color: #5d4037; font-size: 28px; margin-bottom: 20px;">Las palabras forman nuestro idioma</h2>
+        <p style="color: #3e2723; max-width: 700px; margin: 0 auto 15px auto; line-height: 1.6;">El Diccionario de la lengua española es una obra de referencia para consultar palabras y conocer sus significados y usos.</p>
+        <p style="color: #3e2723; max-width: 700px; margin: 0 auto 25px auto; line-height: 1.6;">Conocer nuestro idioma nos permite comunicarnos mejor y comprender los textos que leemos.</p>
+        <a href="detalle-enciclopedia.html" style="display: inline-block; background-color: #8d6e63; color: #f5efe6; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold;">Consultar una palabra</a>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <div id="seccion-picks">
+        <div class="contenedor-picks" style="max-width: 1200px; margin: 0 auto; padding: 0 25px;">
+            <h2>📌 Selecciones de la semana</h2>
+            <div class="pick-item" style="padding: 15px 20px; margin: 10px 0; border-radius: 8px;">
+                <p class="pick-titulo"><strong>Música: Popular y Jazz: Biografías</strong></p>
+                <p class="pick-autor">Fabían</p>
+            </div>
+            <div class="pick-item" style="padding: 15px 20px; margin: 10px 0; border-radius: 8px;">
+                <p class="pick-titulo"><strong>Cristianismo: General</strong></p>
+                <p class="pick-autor">Psicología Y Religión</p>
+            </div>
+        </div>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <div id="usuarios" style="padding: 30px 25px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2>🏛️ Mira quién está usando encyclopedia.com</h2>
+            <p class="subtitulo">Las mejores universidades e instituciones utilizan encyclopedia.com todos los días para sus investigaciones.</p>
+            <div class="usuarios-grid" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 25px;">
+                <div class="usuario-card" style="padding: 20px 25px; border-radius: 8px; text-align: center; width: 200px;">
+                    <img src="../imagenes/harvar.png" alt="Harvard University" class="usuario-img" style="width: 120px; height: auto; display: block; margin: 0 auto 10px auto;">
+                    <p class="reciente">Investigado recientemente sobre <strong>Gripe pandémica</strong></p>
+                    <a href="detalle-enciclopedia.html" class="btn-leer" style="display: inline-block; padding: 6px 25px; border-radius: 5px; text-decoration: none; font-size: 12px; font-weight: bold;">Lea aquí</a>
+                </div>
+                <div class="usuario-card" style="padding: 20px 25px; border-radius: 8px; text-align: center; width: 200px;">
+                    <img src="../imagenes/nasa.png" alt="NASA" class="usuario-img" style="width: 120px; height: auto; display: block; margin: 0 auto 10px auto;">
+                    <p class="reciente">Investigado recientemente sobre <strong>Bacteriófagos</strong></p>
+                    <a href="detalle-enciclopedia.html" class="btn-leer" style="display: inline-block; padding: 6px 25px; border-radius: 5px; text-decoration: none; font-size: 12px; font-weight: bold;">Lea aquí</a>
+                </div>
+                <div class="usuario-card" style="padding: 20px 25px; border-radius: 8px; text-align: center; width: 200px;">
+                    <img src="../imagenes/new.png" alt="The New York Times" class="usuario-img" style="width: 120px; height: auto; display: block; margin: 0 auto 10px auto;">
+                    <p class="reciente">Investigado recientemente sobre <strong>El rape</strong></p>
+                    <a href="detalle-enciclopedia.html" class="btn-leer" style="display: inline-block; padding: 6px 25px; border-radius: 5px; text-decoration: none; font-size: 12px; font-weight: bold;">Lea aquí</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <footer id="footer" style="padding: 30px 20px; text-align: center;">
+        <div class="footer-contenedor" style="max-width: 1200px; margin: 0 auto;">
+            <div class="footer-enlaces" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 15px 25px; margin-bottom: 20px;">
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold;">Preguntas frecuentes</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold;">Contáctanos</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold;">Prensa</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold;">Conferencias</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold;">Términos y condiciones</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold;">Privacidad</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; font-weight: bold;">Estudiantes</a>
+            </div>
+            <p class="footer-copyright" style="font-size: 12px; margin-top: 10px;"><strong>© 2026 Encyclopædia.com</strong> | Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

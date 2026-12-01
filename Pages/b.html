@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frame Horizontal - Novedades</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #16213e;
+            color: #e0e0e0;
+            padding: 15px 20px;
+            margin: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+        h2 {
+            color: #f5a623;
+            border-bottom: 2px solid #f5a623;
+            padding-bottom: 8px;
+            font-size: 18px;
+        }
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .item {
+            background: rgba(245, 166, 35, 0.12);
+            border: 1px solid rgba(245, 166, 35, 0.25);
+            border-radius: 6px;
+            padding: 10px 18px;
+            font-size: 13px;
+            transition: all 0.3s;
+        }
+        .item:hover {
+            background: rgba(245, 166, 35, 0.25);
+            transform: scale(1.02);
+        }
+        .item .fecha {
+            color: #f5a623;
+            font-size: 10px;
+            display: block;
+            margin-top: 3px;
+        }
+        .destacado {
+            border-left: 3px solid #f5a623;
+            background: rgba(245, 166, 35, 0.20);
+        }
+        .badge-nuevo {
+            background: #f5a623;
+            color: #16213e;
+            padding: 1px 10px;
+            border-radius: 12px;
+            font-size: 10px;
+            font-weight: bold;
+            margin-left: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h2>🆕 NOVEDADES DE LA SEMANA</h2>
+    <div class="grid">
+        <div class="item destacado">
+            Batman #150 <span class="badge-nuevo">NUEVO</span>
+            <span class="fecha">📅 15 Sep 2026</span>
+        </div>
+        <div class="item destacado">
+            Spider-Man #60 <span class="badge-nuevo">NUEVO</span>
+            <span class="fecha">📅 14 Sep 2026</span>
+        </div>
+        <div class="item">
+            X-Men #40
+            <span class="fecha">📅 12 Sep 2026</span>
+        </div>
+        <div class="item">
+            The Walking Dead #195
+            <span class="fecha">📅 10 Sep 2026</span>
+        </div>
+        <div class="item">
+            Saga #65
+            <span class="fecha">📅 08 Sep 2026</span>
+        </div>
+        <div class="item">
+            Wonder Woman #820
+            <span class="fecha">📅 05 Sep 2026</span>
+        </div>
+        <div class="item">
+            Avengers #80
+            <span class="fecha">📅 03 Sep 2026</span>
+        </div>
+        <div class="item">
+            Hellboy: The Bones of Giants
+            <span class="fecha">📅 01 Sep 2026</span>
+        </div>
+    </div>
+    <p style="color: #888; font-size: 12px; margin-top: 15px;">📢 Lanzamientos actualizados diariamente</p>
+</body>
+</html>

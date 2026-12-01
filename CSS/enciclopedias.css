@@ -1,0 +1,300 @@
+/* CSS Externo - Estilos para Encyclopedia.com */
+
+/* Reinicia todos los márgenes, paddings y el modelo de caja */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales para todo el cuerpo de la página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5efe6;
+    /* Beige claro */
+    color: #3e2723;
+    /* Texto oscuro */
+}
+
+/* ===== NUEVO HEADER TIPO DICCIONARIO CON LOGO ===== */
+#header-diccionario {
+    background-color: #5d4037;
+    /* Café medio */
+    padding: 30px 20px;
+    color: #f5efe6;
+}
+
+.header-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-contenido .logo-header {
+    height: 80px;
+    width: auto;
+    display: block;
+}
+
+.header-texto {
+    text-align: left;
+}
+
+#header-diccionario .idioma {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #d7ccc8;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+}
+
+#header-diccionario h1 {
+    font-size: 38px;
+    color: #ffffff;
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+#header-diccionario .subtitulo {
+    font-size: 16px;
+    color: #e8dcca;
+    font-style: italic;
+    margin: 0;
+}
+
+/* ===== NAVBAR (Flexbox) ===== */
+.navbar {
+    background-color: #3e2723;
+    /* Café muy oscuro */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #8d6e63;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    color: #e8dcca;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    transition: color 0.3s;
+    padding: 5px 0;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar ul li a:hover {
+    color: #ffffff;
+    border-bottom: 2px solid #a1887f;
+}
+
+/* ===== SUBMENÚ DESPLEGABLE ===== */
+.navbar ul li .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #5d4037;
+    min-width: 180px;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    flex-direction: column;
+    gap: 0;
+    border: 1px solid #8d6e63;
+    border-top: none;
+}
+
+.navbar ul li:hover .submenu {
+    display: flex;
+}
+
+.navbar ul li .submenu li {
+    width: 100%;
+}
+
+.navbar ul li .submenu li a {
+    color: #e8dcca;
+    padding: 10px 20px;
+    font-size: 13px;
+    text-align: left;
+    display: block;
+    border-bottom: none;
+}
+
+.navbar ul li .submenu li a:hover {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    border-bottom: none;
+}
+
+/* ===== SECCIONES ===== */
+#seccion-picks {
+    background-color: #e8dcca;
+    color: #3e2723;
+    padding: 30px 0;
+}
+
+#seccion-picks h2 {
+    color: #3e2723;
+}
+
+#seccion-picks .pick-item {
+    background-color: rgba(141, 110, 99, 0.15);
+    border-left: 4px solid #8d6e63;
+}
+
+#seccion-picks .pick-titulo strong {
+    color: #3e2723;
+}
+
+#seccion-picks .pick-autor {
+    color: #5d4037;
+}
+
+#usuarios {
+    background-color: #ffffff;
+    color: #3e2723;
+}
+
+#usuarios h2,
+#usuarios .subtitulo {
+    color: #5d4037;
+}
+
+#usuarios .usuario-card {
+    background-color: #f5efe6;
+    border-left: 4px solid #8d6e63;
+}
+
+#usuarios .reciente {
+    color: #5d4037;
+}
+
+#usuarios .reciente strong {
+    color: #8d6e63;
+}
+
+#usuarios .btn-leer {
+    background-color: #8d6e63;
+    color: #f5efe6;
+}
+
+#usuarios .btn-leer:hover {
+    background-color: #5d4037;
+}
+
+/* ===== FOOTER CAFÉ ===== */
+#footer {
+    background-color: #3e2723;
+    color: #e8dcca;
+}
+
+#footer .footer-enlaces a {
+    color: #d7ccc8;
+}
+
+#footer .footer-enlaces a:hover {
+    color: #ffffff;
+}
+
+#footer .footer-copyright strong {
+    color: #a1887f;
+}
+
+/* ===== IMÁGENES RESPONSIVAS ===== */
+img,
+object,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media screen and (max-width: 768px) {
+    .header-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-texto {
+        text-align: center;
+    }
+
+    .header-contenido .logo-header {
+        height: 60px;
+    }
+
+    #header-diccionario h1 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .navbar ul li .submenu {
+        position: static;
+        display: none;
+        width: 100%;
+        box-shadow: none;
+        border: none;
+        background-color: transparent;
+        padding-left: 20px;
+    }
+
+    .navbar ul li:hover .submenu {
+        display: block;
+    }
+
+    #usuarios .usuarios-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #header-diccionario h1 {
+        font-size: 22px;
+    }
+
+    .navbar ul li a {
+        font-size: 11px;
+    }
+
+    #usuarios .usuario-card {
+        width: 100%;
+    }
+}

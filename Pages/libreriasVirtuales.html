@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Libros y Revistas: descubre novedades y encuentra tus próximas lecturas.">
+    <link rel="stylesheet" href="../CSS/libreriasVirtuales.css">
+    <title>Librerías virtuales | Libros y Revistas</title>
+    <script src="../JS/libreriasVirtuales.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="encabezado">
+            <div class="marca">
+                <img src="../Img/icono/libroHeader.png" alt="Icono de libros" class="logo">
+                <p class="pequeno">LIBROS Y REVISTAS</p>
+            </div>
+            <h1>Librerías virtuales</h1>
+            <p>Descubre novedades, explora categorías y encuentra tu próxima lectura.</p>
+        </div>
+    </header>
+
+    <nav class="mainNav">
+        <button class="menuToggle" id="menuToggle" type="button"
+            aria-expanded="false" aria-controls="navLinks">Menú</button>
+        <div class="navLinks" id="navLinks">
+            <a href="Librerias.html">Inicio</a>
+            <a href="libros.html">Libros</a>
+            <a href="diccionario.html">Diccionario</a>
+            <a href="editoriales.html">Editoriales</a>
+            <a href="enciclopedias.html">Enciclopedias</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="virtualHero">
+            <div class="virtualHeroText">
+                <p class="eyebrow">LECTURAS PARA CADA MOMENTO</p>
+                <h2>Tu próxima historia está a unos clics</h2>
+                <p>Explora novedades, encuentra títulos por tema y arma una selección de lecturas desde un solo lugar.</p>
+                <a class="mainButton" href="#catalogoVirtual">Explorar catálogo</a>
+            </div>
+
+            <div class="heroImage">
+                <img id="mainBookImage" alt="Imagen principal de libros">
+            </div>
+        </section>
+
+        <section class="newReleases sectionWrap">
+            <div class="sectionHeading">
+                <div>
+                    <p class="eyebrow">RECIÉN LLEGADOS</p>
+                    <h2>Novedades para descubrir</h2>
+                </div>
+                <p>Descubre algunas de las obras más conocidas y recomendadas para tus próximas lecturas.</p>
+            </div>
+
+            <div class="releaseGrid" id="releaseGrid">
+                <article class="releaseCard">
+                    <div class="bookImage">
+                        <img id="releaseImage1" alt="Portada de Sapiens">
+                    </div>
+                    <div class="releaseInfo">
+                        <span class="bookTag">RECOMENDADO</span>
+                        <h3>Sapiens: De animales a dioses</h3>
+                        <p>Autor: Yuval Noah Harari</p>
+                        <p>Un recorrido por la historia de la humanidad y su evolución a través del tiempo.</p>
+                        <strong>S/ 72.00</strong>
+                    </div>
+                </article>
+
+                <article class="releaseCard">
+                    <div class="bookImage">
+                        <img id="releaseImage2" alt="Portada de Hábitos atómicos">
+                    </div>
+                    <div class="releaseInfo">
+                        <span class="bookTag">RECOMENDADO</span>
+                        <h3>Hábitos atómicos</h3>
+                        <p>Autor: James Clear</p>
+                        <p>Una obra sobre cómo pequeños cambios diarios pueden mejorar nuestra vida.</p>
+                        <strong>S/ 58.00</strong>
+                    </div>
+                </article>
+
+                <article class="releaseCard">
+                    <div class="bookImage">
+                        <img id="releaseImage3" alt="Portada de El principito">
+                    </div>
+                    <div class="releaseInfo">
+                        <span class="bookTag">CLÁSICO</span>
+                        <h3>El principito</h3>
+                        <p>Autor: Antoine de Saint-Exupéry</p>
+                        <p>Una historia que invita a reflexionar sobre la amistad, el amor y la vida.</p>
+                        <strong>S/ 35.00</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalogSection" id="catalogoVirtual">
+            <div class="sectionWrap">
+                <div class="sectionHeading">
+                    <div>
+                        <p class="eyebrow">BIBLIOTECA DIGITAL</p>
+                        <h2>Encuentra un libro a tu manera</h2>
+                    </div>
+                    <p>Busca por título, autor o filtra por categoría para encontrar una lectura.</p>
+                </div>
+
+                <div class="catalogTools">
+                    <label for="bookSearch">Buscar libro</label>
+                    <input type="search" id="bookSearch" placeholder="Escribe un título, autor o tema">
+
+                    <label for="categoryFilter">Categoría</label>
+                    <select id="categoryFilter">
+                        <option value="todos">Todas las categorías</option>
+                        <option value="Novela">Novela</option>
+                        <option value="Historia">Historia</option>
+                        <option value="Filosofia">Filosofía</option>
+                        <option value="Desarrollo personal">Desarrollo personal</option>
+                    </select>
+
+                    <button class="mainButton" id="clearFilters" type="button">Limpiar filtros</button>
+                </div>
+
+                <p class="resultMessage" id="resultMessage" aria-live="polite">
+                    Mostrando todos los libros.
+                </p>
+                <div class="catalogGrid" id="catalogGrid"></div>
+            </div>
+        </section>
+
+        <section class="basketSection sectionWrap">
+            <div class="basketIntro">
+                <p class="eyebrow">TU SELECCIÓN</p>
+                <h2>Lista de lectura</h2>
+                <p>Agrega los títulos que te interesen. El total se actualizará automáticamente.</p>
+            </div>
+
+            <div class="basketPanel">
+                <div id="basketItems">
+                    <p class="emptyBasket">Todavía no has agregado libros.</p>
+                </div>
+                <div class="basketTotal">
+                    <span>Total estimado</span>
+                    <strong id="basketTotal">S/ 0.00</strong>
+                </div>
+                <button class="mainButton" id="finishSelection" type="button">
+                    Confirmar selección
+                </button>
+            </div>
+        </section>
+
+        <section class="virtualCta">
+            <div>
+                <p class="eyebrow">¿NECESITAS AYUDA?</p>
+                <h2>Estamos aquí para acompañarte</h2>
+                <p>Envía una consulta, comparte una sugerencia o revisa nuestras preguntas frecuentes.</p>
+            </div>
+            <a class="lightButton" href="centroAtencion.html">Ir al centro de atención</a>
+        </section>
+
+        <div class="modalOverlay" id="bookModal" aria-hidden="true">
+            <div class="bookModalContent" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+                <button class="modalClose" id="closeBookModal" type="button" aria-label="Cerrar ventana">×</button>
+                <p class="eyebrow">DETALLE DEL LIBRO</p>
+                <h2 id="modalTitle">Título</h2>
+                <p id="modalAuthor"></p>
+                <p id="modalDescription"></p>
+                <p class="modalPrice" id="modalPrice"></p>
+                <button class="mainButton" id="modalAddButton" type="button">Agregar a mi lista</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="pie fondoimg borderDiv">
+            <section>
+                <h2>Sobre Nosotros</h2>
+                <hr>
+                <p>Somos estudiantes de la Universidad Tecnológica del Perú de la carrera de Ingeniería en Sistemas e Informática y de Software.</p>
+            </section>
+
+            <section>
+                <h2>Suscríbete</h2>
+                <ul>
+                    <li><a href="">Facebook</a></li>
+                    <li><a href="">Instagram</a></li>
+                    <li><a href="">TikTok</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Contacto</h2>
+                <ul>
+                    <li><a href="">WhatsApp</a></li>
+                    <li><a href="">LibreriaRevistas@gmail.com</a></li>
+                </ul>
+            </section>
+        </div>
+    </footer>
+</body>
+</html>

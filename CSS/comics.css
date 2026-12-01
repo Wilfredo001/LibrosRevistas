@@ -1,0 +1,713 @@
+/* CSS Externo - Estilos para Comic World */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5efe6;
+    /* Beige claro */
+    color: #3e2723;
+    /* Texto oscuro */
+}
+
+/*  NUEVO HEADER TIPO DICCIONARIO CON LOGO  */
+#header-diccionario {
+    background-color: #5d4037;
+    /* Café medio */
+    padding: 30px 20px;
+    color: #f5efe6;
+    overflow: hidden;
+}
+
+.header-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.header-contenido .logo-header {
+    height: 80px;
+    width: auto;
+    display: block;
+}
+
+.header-texto {
+    text-align: left;
+    animation-name: slidein;
+    animation-duration: 3s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 1;
+}
+
+@keyframes slidein {
+    from {
+        margin-left: 100%;
+        width: 300%;
+    }
+
+    to {
+        margin-left: 0%;
+        width: 100%;
+    }
+}
+
+#header-diccionario .idioma {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #d7ccc8;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+}
+
+#header-diccionario h1 {
+    font-size: 38px;
+    color: #ffffff;
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+#header-diccionario .subtitulo {
+    font-size: 16px;
+    color: #e8dcca;
+    font-style: italic;
+    margin: 0;
+}
+
+/* ===== NAVBAR (Flexbox) ===== */
+.navbar {
+    background-color: #3e2723;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #8d6e63;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    color: #e8dcca;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    transition: color 0.3s;
+    padding: 5px 0;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar ul li a:hover {
+    color: #ffffff;
+    border-bottom: 2px solid #a1887f;
+}
+
+/* ===== SUBMENÚ DESPLEGABLE ===== */
+.navbar ul li .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #5d4037;
+    min-width: 180px;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    flex-direction: column;
+    gap: 0;
+    border: 1px solid #8d6e63;
+    border-top: none;
+}
+
+.navbar ul li:hover .submenu {
+    display: flex;
+}
+
+.navbar ul li .submenu li {
+    width: 100%;
+}
+
+.navbar ul li .submenu li a {
+    color: #e8dcca;
+    padding: 10px 20px;
+    font-size: 13px;
+    text-align: left;
+    display: block;
+    border-bottom: none;
+}
+
+.navbar ul li .submenu li a:hover {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    border-bottom: none;
+}
+
+/* ===== SECCIONES ===== */
+#destacado {
+    background: linear-gradient(135deg, #e8dcca, #f5efe6);
+    padding: 30px 20px;
+}
+
+#destacado h2 {
+    color: #5d4037;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#destacado .comic-destacado {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #d7ccc8;
+}
+
+#destacado .img-destacada {
+    flex: 1 1 200px;
+    max-width: 250px;
+    /* Torsión estática permanente */
+    transform: skewX(-10deg) skewY(-5deg);
+    /* SIN animación, solo torsión */
+    border: 3px solid #8d6e63;
+    box-shadow: 0 0 15px rgba(141, 110, 99, 0.5);
+}
+
+@keyframes slideinImagen {
+    from {
+        margin-left: 100%;
+        width: 300%;
+    }
+
+    to {
+        margin-left: 0%;
+        width: 100%;
+    }
+}
+
+#destacado .info-destacado {
+    flex: 1;
+}
+
+#destacado .info-destacado h3 {
+    color: #3e2723;
+    font-size: 24px;
+    margin: 0 0 8px 0;
+}
+
+#destacado .info-destacado .autor {
+    color: #5d4037;
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+#destacado .info-destacado .etiqueta {
+    background: #8d6e63;
+    color: #f5efe6;
+    padding: 3px 14px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+#destacado .info-destacado .descripcion {
+    color: #3e2723;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+#destacado .btn-comprar {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    padding: 8px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#destacado .btn-comprar:hover {
+    background-color: #5d4037;
+    transform: scale(1.05);
+}
+
+#frames {
+    background: #f5efe6;
+    padding: 30px 20px;
+}
+
+#frames h2 {
+    color: #5d4037;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+#frames .contenedor-frames {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#frames .frame-vertical {
+    height: 350px;
+}
+
+#frames .frame-horizontal {
+    height: 250px;
+}
+
+#frames .iframe-vertical,
+#frames .iframe-horizontal {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #8d6e63;
+    border-radius: 8px;
+    background: #f5efe6;
+}
+
+#mas-vendidos {
+    background: #e8dcca;
+    padding: 30px 0;
+}
+
+#mas-vendidos h2 {
+    color: #5d4037;
+    font-size: 22px;
+    margin-bottom: 20px;
+    padding-left: 25px;
+}
+
+/* ===== GRID DE CÓMICS (Más Vendidos) ===== */
+.grid-comics {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.comic-card {
+    text-align: center;
+    padding: 15px 10px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    border: 1px solid #d7ccc8;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.comic-card .img-comic {
+    width: 90px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+    border-radius: 4px;
+    border: 2px solid #8d6e63;
+}
+
+.comic-card .nombre-comic {
+    font-weight: bold;
+    color: #3e2723;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.comic-card .autor-comic {
+    color: #5d4037;
+    font-size: 12px;
+    margin: 3px 0;
+}
+
+.comic-card .genero {
+    background: #8d6e63;
+    color: #f5efe6;
+    padding: 2px 12px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: bold;
+    display: inline-block;
+    margin: 5px 0 8px 0;
+}
+
+.btn-comprar-tabla {
+    background: #8d6e63;
+    color: #f5efe6;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-comprar-tabla:hover {
+    background: #5d4037;
+    transform: scale(1.05);
+}
+
+#editoriales {
+    background: #ffffff;
+    padding: 25px;
+}
+
+#editoriales h2 {
+    color: #5d4037;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.editoriales-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.editorial {
+    background: rgba(141, 110, 99, 0.15);
+    color: #5d4037;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    border: 1px solid rgba(141, 110, 99, 0.3);
+    text-align: center;
+}
+
+#suscripcion {
+    background: #ffffff;
+    padding: 25px;
+}
+
+#suscripcion h2 {
+    color: #5d4037;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+fieldset {
+    border: 2px solid #8d6e63;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin: 15px 0;
+    background: #f5efe6;
+}
+
+legend {
+    background: #8d6e63;
+    color: #f5efe6;
+    padding: 5px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"] {
+    padding: 8px 12px;
+    border: 1px solid #d7ccc8;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #3e2723;
+    font-size: 14px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus {
+    border-color: #8d6e63;
+    outline: none;
+}
+
+input[type="radio"] {
+    margin: 0 5px 0 10px;
+}
+
+input[type="submit"] {
+    background: #8d6e63;
+    color: #f5efe6;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: #5d4037;
+}
+
+input[type="reset"] {
+    background: #7f8c8d;
+    color: #ffffff;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+input[type="reset"]:hover {
+    background: #6c7a7a;
+}
+
+input[disabled] {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.5;
+}
+
+#mapa {
+    background: #e8dcca;
+    padding: 25px;
+    text-align: center;
+}
+
+#mapa h2 {
+    color: #5d4037;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#mapa video {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border: 3px solid #8d6e63;
+    border-radius: 8px;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+#mapa video:hover {
+    transform: scale(1.05);
+    opacity: 0.8;
+    box-shadow: 0 0 20px rgba(141, 110, 99, 0.6);
+}
+
+/* ===== FOOTER CAFÉ ===== */
+#footer {
+    background: #3e2723;
+    color: #e8dcca;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+#footer .footer-contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#footer .footer-enlaces {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    margin-bottom: 20px;
+}
+
+#footer .footer-enlaces a {
+    color: #d7ccc8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#footer .footer-enlaces a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+#footer .footer-copyright {
+    color: #7f8c8d;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+#footer .footer-copyright strong {
+    color: #a1887f;
+}
+
+/* ===== MARQUEE ===== */
+marquee {
+    background: #8d6e63;
+    color: #f5efe6;
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* ===== HR ===== */
+hr {
+    border: none;
+    border-top: 2px solid #d7ccc8;
+    margin: 0;
+}
+
+/* ===== PÁRRAFOS Y ETIQUETAS BÁSICAS ===== */
+p {
+    margin: 5px 0;
+}
+
+strong {
+    color: #8d6e63;
+}
+
+em {
+    color: #5d4037;
+    font-style: italic;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+h2 {
+    color: #5d4037;
+    font-size: 1.5em;
+}
+
+h3 {
+    color: #3e2723;
+    font-size: 1.2em;
+}
+
+/* ===== IMÁGENES RESPONSIVAS ===== */
+img,
+object,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media screen and (max-width: 1024px) {
+    .grid-comics {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-texto {
+        text-align: center;
+    }
+
+    .header-contenido .logo-header {
+        height: 60px;
+    }
+
+    #header-diccionario h1 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .navbar ul li .submenu {
+        position: static;
+        display: none;
+        width: 100%;
+        box-shadow: none;
+        border: none;
+        background-color: transparent;
+        padding-left: 20px;
+    }
+
+    .navbar ul li:hover .submenu {
+        display: block;
+    }
+
+    #destacado .comic-destacado {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #destacado .img-destacada {
+        transform: skewX(-5deg) skewY(-2deg);
+    }
+
+    .grid-comics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #mapa video {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #header-diccionario h1 {
+        font-size: 22px;
+    }
+
+    .navbar ul li a {
+        font-size: 11px;
+    }
+
+    .grid-comics {
+        grid-template-columns: 1fr;
+    }
+
+    .editoriales-grid {
+        grid-template-columns: 1fr;
+    }
+}

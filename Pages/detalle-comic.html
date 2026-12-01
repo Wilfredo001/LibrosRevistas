@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Cómic - Frames y Suscripción</title>
+    <link rel="stylesheet" href="../css/comics.css">
+    
+    <style>
+        /* ===== ESTILOS ESPECÍFICOS PARA ESTA PÁGINA ===== */
+        .seccion-frames {
+            padding: 30px 20px;
+            background: #f5efe6;
+        }
+        .seccion-frames h2 {
+            color: #5d4037;
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .contenedor-frames {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .frame-vertical { height: 350px; }
+        .frame-horizontal { height: 250px; }
+        .iframe-vertical, .iframe-horizontal {
+            width: 100%;
+            height: 100%;
+            border: 2px solid #8d6e63;
+            border-radius: 8px;
+            background: #f5efe6;
+        }
+
+        .seccion-suscripcion {
+            background: #ffffff;
+            padding: 25px;
+            margin: 20px;
+            border-radius: 8px;
+        }
+        .seccion-suscripcion h2 {
+            color: #5d4037;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        fieldset {
+            border: 2px solid #8d6e63;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin: 15px 0;
+            background: #f5efe6;
+        }
+        legend {
+            background: #8d6e63;
+            color: #f5efe6;
+            padding: 5px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], input[type="number"] {
+            border: 1px solid #d7ccc8;
+            background: #ffffff;
+            color: #3e2723;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        input[type="submit"] {
+            background: #8d6e63;
+            color: #f5efe6;
+            padding: 10px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        input[type="submit"]:hover {
+            background: #5d4037;
+        }
+        input[type="reset"] {
+            background: #7f8c8d;
+            color: #ffffff;
+            padding: 10px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        input[type="reset"]:hover {
+            background: #6c7a7a;
+        }
+
+        .volver-btn {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .volver-btn a {
+            display: inline-block;
+            background-color: #8d6e63;
+            color: #f5efe6;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .volver-btn a:hover {
+            background-color: #5d4037;
+        }
+
+        @media screen and (max-width: 768px) {
+            .frame-vertical { height: 250px; }
+            .frame-horizontal { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <span class="logo-titulo" style="color: #f5efe6; font-size: 28px; font-weight: bold;">COMIC<span style="color: #a1887f;">.</span>WORLD</span>
+    </nav>
+
+    <!-- Contenido de la página de detalles -->
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+
+        <!-- ===== FRAMES (Movido desde comics.html) ===== -->
+        <div class="seccion-frames">
+            <h2>🌐 EXPLORA NUESTRO UNIVERSO</h2>
+            <div class="contenedor-frames">
+                <div class="frame-vertical">
+                    <iframe src="a.html" title="Frame Vertical - Cómics" class="iframe-vertical"></iframe>
+                </div>
+                <div class="frame-horizontal">
+                    <iframe src="b.html" title="Frame Horizontal - Novedades" class="iframe-horizontal"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 20px 0;">
+
+        <!-- ===== SUSCRIPCIÓN (Movido desde comics.html) ===== -->
+        <div class="seccion-suscripcion">
+            <h2>📝 SUSCRÍBETE AL NEWSLETTER</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <p>Nombre: <input type="text" name="nombre" size="30" placeholder="Tu nombre" required></p>
+                    <p>Email: <input type="email" name="email" size="35" placeholder="tu@email.com"></p>
+                    <p>Edad: <input type="number" name="edad" min="18" size="10"></p>
+                    <p>Sexo:
+                        <input type="radio" name="hm" value="h" required> Hombre
+                        <input type="radio" name="hm" value="m" required> Mujer
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Preferencias</legend>
+                    <p>Género favorito: <input type="text" name="genero" size="25" placeholder="superhéroes, terror..."></p>
+                    <p>Editorial favorita: <input type="text" name="editorial" size="25" placeholder="DC, Marvel, Image..."></p>
+                </fieldset>
+                <p>
+                    <input type="submit" value="Suscribirme">
+                    <input type="reset" value="Borrar">
+                    <input type="submit" value="Enviar" disabled>
+                </p>
+            </form>
+        </div>
+
+        <!-- Botón para volver -->
+        <div class="volver-btn">
+            <a href="comics.html">⬅ Volver a Cómics</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-contenedor">
+            <div class="footer-enlaces">
+                <a href="Librerias.html">Inicio</a>
+                <a href="comics.html">Cómics</a>
+                <a href="#">Más vendidos</a>
+                <a href="editoriales.html">Editoriales</a>
+            </div>
+            <p class="footer-copyright"><strong>© 2026 Comic World</strong> | Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

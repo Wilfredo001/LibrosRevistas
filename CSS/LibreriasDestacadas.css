@@ -1,0 +1,518 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1eb;
+    color: #333333;
+}
+
+
+/* ENCABEZADO */
+
+header {
+    background-color: #654321;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.encabezado {
+    max-width: 900px;
+    margin: auto;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 40px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+}
+
+.marca .pequeno {
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.encabezado h1 {
+    font-size: 40px;
+    margin: 15px 0 10px;
+}
+
+.encabezado > p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+
+/* NAVEGACIÓN */
+
+nav {
+    background-color: #30231d;
+    text-align: center;
+    padding: 16px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 4px 8px;
+    padding: 8px;
+    border-radius: 3px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
+}
+
+nav a:hover {
+    background-color: #654321;
+    color: #eadfd2;
+    transform: scale(1.03);
+}
+
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    background-color: #654321;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.boton:hover {
+    background-color: #765536;
+    color: white;
+    transform: scale(1.03);
+}
+
+.boton-claro {
+    background-color: #eadfd2;
+    color: #654321;
+}
+
+.boton-claro:hover {
+    background-color: white;
+    color: #654321;
+}
+
+
+/* PRESENTACIÓN PRINCIPAL */
+
+.presentacion-librerias {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding: 55px 8%;
+    background-color: #eadfd2;
+    box-sizing: border-box;
+}
+
+.presentacion-texto {
+    max-width: 520px;
+}
+
+.etiqueta {
+    color: #765536;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.presentacion-texto h2 {
+    color: #654321;
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.presentacion-texto > p:not(.etiqueta) {
+    line-height: 1.8;
+}
+
+.presentacion-imagen {
+    position: relative;
+}
+
+.presentacion-imagen img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.presentacion-imagen span {
+    display: block;
+    background-color: #654321;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+}
+
+
+/* CATÁLOGO DE LIBRERÍAS */
+
+.catalogo-librerias {
+    padding: 55px 8%;
+    background-color: #f5f1eb;
+}
+
+.titulo-catalogo {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.titulo-catalogo h2 {
+    color: #654321;
+    font-size: 32px;
+    margin-top: 10px;
+}
+
+.titulo-catalogo > p {
+    max-width: 350px;
+    line-height: 1.7;
+}
+
+.libreria-fila {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 30px;
+    align-items: center;
+    padding: 25px 0;
+    border-top: 1px solid #c9c1ba;
+}
+
+.libreria-foto img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: transform 0.2s ease;
+}
+
+.libreria-foto img:hover {
+    transform: scale(1.03);
+}
+
+.numero-libreria {
+    color: #765536;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.libreria-info h3 {
+    color: #654321;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.libreria-info > p {
+    line-height: 1.8;
+}
+
+.libreria-detalle {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 18px;
+    padding-left: 15px;
+    border-left: 3px solid #765536;
+}
+
+.libreria-detalle strong {
+    color: #654321;
+    font-size: 14px;
+}
+
+.libreria-detalle span {
+    color: #765536;
+    font-size: 14px;
+}
+
+
+/* GUÍA FINAL */
+
+.guia-librerias {
+    padding: 50px 8%;
+    background-color: #654321;
+    color: white;
+}
+
+.guia-texto {
+    max-width: 650px;
+}
+
+.guia-texto .etiqueta {
+    color: #eadfd2;
+}
+
+.guia-texto h2 {
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.guia-texto > p:not(.etiqueta) {
+    line-height: 1.7;
+}
+
+.guia-pasos {
+    margin: 30px 0;
+    border-top: 1px solid #806142;
+}
+
+.guia-paso {
+    display: flex;
+    align-items: start;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #806142;
+    transition: padding-left 0.2s ease;
+}
+
+.guia-paso:hover {
+    padding-left: 8px;
+}
+
+.guia-paso > span {
+    font-size: 25px;
+    font-weight: bold;
+    color: #eadfd2;
+}
+
+.guia-paso h3 {
+    margin: 0 0 8px;
+}
+
+.guia-paso p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #30231d;
+    color: white;
+    padding: 25px;
+}
+
+.pie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.pie section {
+    min-width: 0;
+}
+
+.pie h2 {
+    font-size: 21px;
+}
+
+.pie p {
+    line-height: 1.7;
+}
+
+.pie ul {
+    padding-left: 20px;
+}
+
+.pie li {
+    margin: 10px 0;
+}
+
+.pie a {
+    color: #eadfd2;
+    text-decoration: none;
+    transition: color 0.2s ease,
+                padding-left 0.2s ease;
+}
+
+.pie a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 800px) {
+
+    /* Encabezado */
+    .encabezado h1 {
+        font-size: 34px;
+    }
+
+    /* Presentación */
+    .presentacion-librerias {
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .presentacion-texto h2 {
+        font-size: 30px;
+    }
+
+    .presentacion-imagen img {
+        height: 280px;
+    }
+
+    /* Catálogo */
+    .catalogo-librerias,
+    .guia-librerias {
+        padding: 40px 5%;
+    }
+
+    .titulo-catalogo {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .libreria-fila {
+        grid-template-columns: 220px 1fr;
+        gap: 22px;
+    }
+
+    /* Footer */
+    .pie {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* CELULAR */
+
+@media (max-width: 500px) {
+
+    /* Encabezado */
+    header {
+        padding: 30px 15px;
+    }
+
+    .marca {
+        gap: 8px;
+    }
+
+    .logo {
+        width: 32px;
+        height: 38px;
+    }
+
+    .marca .pequeno {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+    .encabezado > p {
+        font-size: 16px;
+    }
+
+    /* Navegación */
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 3px;
+        padding: 7px;
+        font-size: 14px;
+    }
+
+    /* Presentación */
+    .presentacion-librerias {
+        grid-template-columns: 1fr;
+        padding: 35px 20px;
+        gap: 25px;
+    }
+
+    .presentacion-texto h2 {
+        font-size: 29px;
+    }
+
+    .presentacion-imagen img {
+        height: 230px;
+    }
+
+    /* Catálogo */
+    .catalogo-librerias {
+        padding: 35px 20px;
+    }
+
+    .titulo-catalogo h2 {
+        font-size: 27px;
+    }
+
+    .libreria-fila {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 22px 0;
+    }
+
+    .libreria-foto img {
+        height: 220px;
+    }
+
+    .libreria-info h3 {
+        font-size: 23px;
+    }
+
+    /* Guía */
+    .guia-librerias {
+        padding: 35px 20px;
+    }
+
+    .guia-texto h2 {
+        font-size: 26px;
+    }
+
+    .guia-paso {
+        gap: 15px;
+    }
+
+    /* Footer */
+    .pie {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    footer {
+        padding: 15px;
+    }
+}
+
+
+/* Accesos a las nuevas páginas del proyecto. */
+.accesos-nuevos { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 500px) { .accesos-nuevos { flex-direction: column; align-items: flex-start; } }

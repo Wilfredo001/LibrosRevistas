@@ -1,0 +1,494 @@
+/* ============================= */
+/* ESTILOS GENERALES */
+/* ============================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f6;
+    color: #333333;
+}
+
+/* ============================= */
+/* ANIMACIONES */
+/* ============================= */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================= */
+/* ENCABEZADO */
+/* ============================= */
+
+header {
+    background-color: #654321;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.encabezado {
+    max-width: 850px;
+    margin: auto;
+    animation: aparecer 1s ease;
+}
+
+.encabezado h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.encabezado p {
+    font-size: 18px;
+}
+
+.pequeno {
+    font-size: 14px !important;
+    letter-spacing: 3px;
+}
+
+/* ============================= */
+/* MENÚ DE NAVEGACIÓN */
+/* ============================= */
+
+nav {
+    background-color: #30231d;
+    text-align: center;
+    padding: 16px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    padding: 8px;
+    transition: background-color 0.3s ease,
+        transform 0.3s ease,
+        color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #654321;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* ============================= */
+/* SECCIÓN DE INICIO */
+/* ============================= */
+
+.inicio {
+    background-color: #eadfd2;
+    text-align: center;
+    padding: 60px 20px;
+    animation: aparecer 0.8s ease;
+}
+
+.texto-inicio {
+    max-width: 800px;
+    margin: auto;
+}
+
+.texto-inicio h2 {
+    color: #654321;
+    font-size: 30px;
+}
+
+.texto-inicio p {
+    line-height: 1.7;
+}
+
+/* ============================= */
+/* BOTONES */
+/* ============================= */
+
+.boton {
+    display: inline-block;
+    background-color: #654321;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #30231d;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px #b7a99b;
+}
+
+/* ============================= */
+/* SECCIONES GENERALES */
+/* ============================= */
+
+.seccion,
+.curiosidad {
+    padding: 55px 50px;
+    animation: aparecer 0.8s ease;
+}
+
+.seccion h2,
+.historia h2,
+.consulta h2,
+.curiosidad h2 {
+    text-align: center;
+    color: #654321;
+    font-size: 30px;
+}
+
+/* ============================= */
+/* CONTENIDO Y CUADROS */
+/* ============================= */
+
+.contenido,
+.contenedor,
+.tarjetas-pequenas {
+    max-width: 900px;
+    margin: 35px auto;
+    display: flex;
+    gap: 30px;
+}
+
+.texto {
+    background-color: white;
+    padding: 25px;
+    width: 60%;
+    box-shadow: 0 4px 10px #d1d5d8;
+}
+
+.texto p,
+.dato p,
+.contenido-tarjeta p {
+    line-height: 1.7;
+}
+
+.dato {
+    background-color: #654321;
+    color: white;
+    padding: 25px;
+    width: 40%;
+}
+
+/* Transiciones de los cuadros */
+
+.texto,
+.dato {
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.texto:hover,
+.dato:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px #c9ced1;
+}
+
+/* ============================= */
+/* SECCIÓN DE HISTORIA */
+/* ============================= */
+
+.historia {
+    background-color: #e8e0d7;
+    padding: 55px 50px;
+    animation: aparecer 0.8s ease;
+}
+
+.descripcion {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px auto;
+    line-height: 1.6;
+}
+
+.contenedor {
+    justify-content: center;
+}
+
+/* ============================= */
+/* TARJETAS E IMÁGENES */
+/* ============================= */
+
+.tarjeta {
+    background-color: white;
+    width: 350px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px #c9ced1;
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Elevación de las tarjetas */
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px #b7a99b;
+}
+
+/* Zoom suave de las imágenes */
+
+.tarjeta img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.tarjeta:hover img {
+    transform: scale(1.05);
+}
+
+.contenido-tarjeta {
+    padding: 22px;
+}
+
+.contenido-tarjeta h3 {
+    color: #654321;
+    font-size: 22px;
+}
+
+/* ============================= */
+/* SECCIÓN DE CONSULTA */
+/* ============================= */
+
+.consulta {
+    background-color: #654321;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    animation: aparecer 0.8s ease;
+}
+
+.consulta h2 {
+    color: white;
+}
+
+form {
+    margin-top: 25px;
+}
+
+/* Campo de texto */
+
+form input[type="text"] {
+    width: 350px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+form input[type="text"]:focus {
+    border-color: #d7b58d;
+    box-shadow: 0 0 8px #d7b58d;
+}
+
+/* Botón para enviar */
+
+form input[type="submit"] {
+    padding: 12px 25px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 4px;
+    background-color: #765536;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: #30231d;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px #30231d;
+}
+
+.nota {
+    font-size: 13px;
+    color: #cfc7c1;
+}
+
+/* ============================= */
+/* TARJETAS PEQUEÑAS */
+/* ============================= */
+
+.tarjetas-pequenas {
+    justify-content: center;
+}
+
+.tarjetas-pequenas div {
+    background-color: white;
+    width: 230px;
+    padding: 22px;
+    text-align: center;
+    border: 1px solid #d7dadd;
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.tarjetas-pequenas div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px #c9ced1;
+}
+
+.tarjetas-pequenas h3 {
+    color: #654321;
+}
+
+/* ============================= */
+/* RUTA SIGUIENTE */
+/* ============================= */
+
+.ruta-siguiente {
+    text-align: center;
+    padding: 42px 20px;
+    background-color: #eadfd2;
+    animation: aparecer 0.8s ease;
+}
+
+.ruta-siguiente p {
+    margin: 0 0 15px;
+    color: #765536;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.ruta-siguiente .boton {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* ============================= */
+/* PIE DE PÁGINA */
+/* ============================= */
+
+footer {
+    background-color: #30231d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #cfc7c1;
+}
+
+/* Transición de enlaces del pie de página */
+
+footer a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease,
+        transform 0.3s ease;
+}
+
+footer a:hover {
+    color: #d7b58d;
+    transform: translateY(-2px);
+}
+
+/* ============================= */
+/* DISEÑO RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 700px) {
+
+    /* Ajustar el encabezado */
+
+    .encabezado h1 {
+        font-size: 32px;
+    }
+
+    /* Menú en varias líneas */
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 4px;
+    }
+
+    /* Contenido en una columna */
+
+    .contenido {
+        flex-direction: column;
+    }
+
+    .texto,
+    .dato {
+        width: auto;
+    }
+
+    /* Tarjetas en una columna */
+
+    .contenedor,
+    .tarjetas-pequenas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .tarjetas-pequenas div {
+        width: auto;
+        max-width: 350px;
+    }
+
+    /* Ajustar los espacios */
+
+    .seccion,
+    .historia,
+    .curiosidad {
+        padding: 40px 20px;
+    }
+
+    /* Adaptar el formulario */
+
+    form input[type="text"] {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    form input[type="submit"] {
+        margin: 12px 0 0;
+    }
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

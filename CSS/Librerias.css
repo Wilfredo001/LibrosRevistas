@@ -1,0 +1,844 @@
+body {
+    margin: 0px;
+    background-image: url("../Img/Div/fondocomplet.png");
+    box-sizing: border-box;
+
+}
+
+.body {
+    /*border: solid red;*/
+    padding: 0px 50px;
+}
+
+.borderDiv {
+    /* border: solid rgb(255, 0, 0) 5px; */
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+
+/*header*/
+#imgheader {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 2px;
+    display: flex;
+    box-sizing: border-box;
+}
+
+#iconHeader {
+    /* border: solid rgb(45, 43, 43) 3px; */
+    margin: 1px;
+    margin-left: -20px;
+    margin-top: -10px;
+    width: 170px;
+    height: auto;
+    box-sizing: border-box;
+
+}
+
+header {
+    width: 100%;
+    height: 155px;
+    margin-bottom: -1px;
+}
+
+.borderDiv {
+    /* border: solid rgb(255, 0, 0) 5px; */
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+.header {
+    padding: 10px;
+    height: 100%;
+    box-sizing: border-box;
+    margin-bottom: 0px;
+
+    /* border: solid rgb(33, 231, 33); */
+    display: grid;
+    gap: 2px;
+    grid-template-columns: 150px 600px 1fr;
+    background-image: url("../Img/Div/fondoPapelViejo.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 3px;
+}
+
+.header h2 {
+    margin-top: 29px;
+    color: rgb(102, 51, 0);
+
+    /* border: solid gray; */
+    margin-bottom: 120px;
+    font-size: 60px;
+}
+
+header hr {
+    margin-right: 10px;
+    margin-top: -45px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    border: solid rgb(55, 45, 31) 1px;
+}
+
+.navegacion ul {
+    font-size: 27px;
+    /* border: solid 4px yellow; */
+    display: flex;
+    gap: 4px;
+    padding-left: 4px;
+    justify-items: center;
+    box-sizing: border-box;
+    font-weight: bold;
+    margin-top: 60px;
+
+}
+
+a {
+    color: rgb(102, 51, 0);
+
+}
+
+li {
+    list-style: none;
+}
+
+.Bnav {
+    width: 100%;
+    display: inline-block;
+    transition: transform 0.2s ease;
+    transition: color 0.1s ease;
+    /* border: solid 2px green; */
+
+}
+
+.Bnav:hover {
+    transform: scale(1.02);
+    color: rgb(143, 72, 1);
+}
+
+
+
+#buscar {
+    padding: 1px;
+    /* border: solid 3px rgb(80, 105, 144) ;*/
+    margin-top: -10px;
+    margin-left: 325px;
+}
+
+#buscar input {
+    border: 2px solid rgb(102, 51, 0);
+    height: 20px;
+    border-radius: 5px;
+    color: rgb(102, 51, 0);
+    ;
+}
+
+#buscar button {
+    border: none;
+    border-radius: 3px;
+}
+
+#buscar button img {
+    width: 20px;
+    height: auto;
+    margin: -2px 1px;
+
+}
+
+main {
+    width: 100%;
+    /* border: solid gray 3px; */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.portada {
+    /* border: solid rgb(91, 50, 241);*/
+    padding: 10px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 700px 1fr;
+    align-items: center top;
+
+}
+
+.portada img {
+
+    width: 300px;
+    height: auto;
+    padding: 0px;
+
+}
+
+.portada h2 {
+    color: rgb(102, 51, 0);
+
+
+}
+
+#portada1 {
+    padding-left: 300px;
+}
+
+#portada1 a {
+    text-decoration: none;
+}
+
+#portada1 h5 {
+    font-size: 20px;
+    margin-left: 32px;
+}
+
+#bt1 {
+    margin-left: 10px;
+    background-color: rgb(53, 53, 230);
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 8px;
+
+    /* Transición */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#bt1:hover {
+    background-color: rgb(35, 35, 180);
+    transform: translateY(-4px);
+}
+
+#bt2 {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 8px;
+
+    /* Transición */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#bt2:hover {
+    background-color: darkgreen;
+    transform: translateY(-4px);
+}
+
+
+#portada1 hr {
+    border: 1px solid rgb(55, 45, 31);
+    margin-top: -12px;
+    margin-bottom: 23px;
+    width: 350px;
+    margin-left: -1px;
+}
+
+.categoria {
+    /* border: solid 3px blueviolet;*/
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 40px;
+    padding-left: 110px;
+    padding-right: 100px;
+
+}
+
+.categoria section {
+    height: 130px;
+    background-image: url("../Img/Categorias/minifondoCategoria.png");
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 3px;
+}
+
+#dicc {
+    width: 60px;
+    height: auto;
+    padding: 0px;
+}
+
+.categoria img {
+    width: 100px;
+    height: auto;
+    padding: 0px;
+}
+
+.texdiv h5 {
+
+    font-size: 20px;
+}
+
+
+#diccionario {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+
+}
+
+.categoria a {
+    display: inline-block;
+    margin-top: -20px;
+}
+
+#diccionarioIdi {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+
+}
+
+
+#editoriales {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+
+}
+
+
+#enciclopedias {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+}
+
+.Librerias {
+    /* border: solid coral;*/
+    align-items: center;
+}
+
+.hr {
+    padding-left: 14px;
+
+    /* border: solid rgb(165, 19, 19);*/
+    display: grid;
+    grid-template-columns: 580px 230px 600px;
+}
+
+.hr h4 {
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+.LibreriasSection {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 30px;
+    padding-left: 57px;
+
+}
+
+.LibreriasSection img {
+    width: 400px;
+    height: 200px;
+    border: solid 2px rgb(195, 170, 139);
+    border-radius: 10px;
+}
+
+.LibreriasSection section h2 {
+    width: 300px;
+    margin-left: 50px;
+    border: solid rgba(98, 77, 46, 0.585) 2px;
+    text-align: center;
+    background-color: rgb(246, 210, 156);
+    border-radius: 6px;
+}
+
+.LibreriasSection a {
+    text-decoration: none;
+}
+
+.revistasSection {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 30px;
+    padding-left: 57px;
+}
+
+.revistasSection img {
+    width: 400px;
+    height: 500px;
+    border: solid 2px rgb(195, 170, 139);
+    border-radius: 10px;
+}
+
+.revistasSection section h2 {
+    width: 300px;
+    margin-left: 50px;
+    border: solid rgba(98, 77, 46, 0.585) 2px;
+    text-align: center;
+    background-color: rgb(246, 210, 156);
+    border-radius: 6px;
+}
+
+.revistasSection a {
+    text-decoration: none;
+}
+
+.pie {
+    display: grid;
+    padding: 30px;
+    padding-left: 170px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.pie section {
+    margin-right: 50px;
+}
+
+.pie hr {
+    width: 177px;
+    margin-left: -0px;
+    margin-top: -18px;
+    border: solid rgb(55, 45, 31) 1px;
+}
+
+.pie a {
+    margin-left: -37px;
+    padding-bottom: 5px;
+    font-size: 13px;
+    display: inline-block;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.fondoimg {
+
+    background-image: url("../Img/Div/fondoPapelViejo.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 3px;
+    margin-bottom: 8px;
+
+}
+
+#imgBodyF {
+    display: block;
+    width: 100%;
+    height: 50px;
+    object-fit: cover;
+    margin: 0;
+}
+
+/* ANIMACIONES Y TRANSICIONES */
+/* TRANSICIONES PARA LOS ENLACES */
+
+/* Menú principal */
+.Bnav {
+    display: inline-block;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.Bnav:hover {
+    transform: scale(1.02);
+    color: rgb(143, 72, 1);
+}
+
+/* Enlaces de las categorías */
+.categoria a {
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.categoria a:hover {
+    color: rgb(143, 72, 1);
+    transform: scale(1.03);
+}
+
+/* Enlaces de las tarjetas de librerías y revistas */
+.Librerias
+
+/* Navegación */
+.Bnav {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Categorías y tarjetas */
+.categoria section,
+.LibreriasSection section,
+.revistasSection section {
+    transition: transform 0.2s ease;
+}
+
+.categoria section:hover,
+.LibreriasSection section:hover,
+.revistasSection section:hover {
+    transform: scale(1.02);
+}
+
+/* Imágenes */
+.LibreriasSection img,
+.revistasSection img {
+    transition: transform 0.2s ease;
+}
+
+.LibreriasSection img:hover,
+.revistasSection img:hover {
+    transform: scale(1.02);
+}
+
+/* Botones de la portada */
+#bt1,
+#bt2 {
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#bt1:hover,
+#bt2:hover {
+    transform: scale(1.03);
+}
+
+
+/* RESPONSIVO PARA TABLETS */
+@media (max-width: 900px) {
+
+    .body {
+        padding: 0px 20px;
+    }
+
+    /* Portada */
+    .portada {
+        grid-template-columns: 1fr 280px;
+        align-items: center;
+    }
+
+    #portada1 {
+        padding-left: 20px;
+    }
+
+    .portada img {
+        width: 100%;
+    }
+
+    /* Categorías */
+    .categoria {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .categoria section {
+        margin-right: 0px;
+        height: auto;
+    }
+
+    /* Librerías */
+    .LibreriasSection {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .LibreriasSection img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .LibreriasSection section h2 {
+        width: 100%;
+        margin: 10px 0px;
+        box-sizing: border-box;
+    }
+
+    /* Revistas */
+    .revistasSection {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .revistasSection img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .revistasSection section h2 {
+        width: 100%;
+        margin: 10px 0px;
+        box-sizing: border-box;
+    }
+
+    /* Títulos de las secciones */
+    .hr {
+        display: flex;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .hr p {
+        display: none;
+    }
+
+    .hr h4 {
+        text-align: center;
+    }
+
+    /* Pie de página */
+    .pie {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 20px;
+    }
+
+    .pie section {
+        margin-right: 10px;
+    }
+
+    .pie a {
+        margin-left: 0px;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+}
+
+
+/* RESPONSIVO PARA CELULARES */
+@media (max-width: 500px) {
+
+    .body {
+        padding: 0px 10px;
+    }
+
+    #imgheader {
+        width: 100%;
+        height: 40px;
+        display: block;
+        object-fit: cover;
+        margin: 0px;
+    }
+
+    /* Header */
+    header {
+        height: auto;
+        margin-bottom: 0px;
+    }
+
+    .header {
+        height: auto;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 10px;
+    }
+
+    #iconHeader {
+        width: 100px;
+        height: auto;
+        margin: 0px auto;
+    }
+
+    .header h2 {
+        font-size: 28px;
+        margin: 10px 0px;
+        text-align: center;
+    }
+
+    header hr {
+        margin: 10px;
+    }
+
+    /* Navegación */
+    .navegacion ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin: 10px 0px;
+        padding: 0px;
+        font-size: 16px;
+    }
+
+    .Bnav {
+        width: auto;
+    }
+
+    /* Buscador */
+    #buscar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 10px 0px;
+    }
+
+    #buscar input {
+        width: 75%;
+        box-sizing: border-box;
+    }
+
+    #buscar button img {
+        display: block;
+        width: 20px;
+        height: auto;
+        margin: 0px;
+    }
+
+    /* Portada */
+    .portada {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    #portada1 {
+        padding-left: 0px;
+    }
+
+    #portada1 h2 {
+        font-size: 25px;
+    }
+
+    #portada1 h5 {
+        font-size: 16px;
+        margin-left: 0px;
+    }
+
+    #portada1 hr {
+        width: 100%;
+        margin: 10px 0px;
+    }
+
+    .portada img {
+        width: 80%;
+        max-width: 260px;
+        height: auto;
+        margin: auto;
+    }
+
+    #bt1,
+    #bt2 {
+        display: inline-block;
+        margin: 5px;
+        font-size: 15px;
+    }
+
+    /* Categorías */
+    .categoria {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .categoria section {
+        height: auto;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    #diccionario {
+        grid-template-columns: 60px 1fr;
+    }
+
+    #diccionarioIdi {
+        grid-template-columns: 80px 1fr;
+    }
+
+    #editoriales,
+    #enciclopedias {
+        grid-template-columns: 80px 1fr;
+    }
+
+    .categoria img {
+        width: 70px;
+        height: auto;
+    }
+
+    #dicc {
+        width: 55px;
+    }
+
+    .texdiv h5 {
+        font-size: 16px;
+    }
+
+    /* Librerías */
+    .LibreriasSection {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .LibreriasSection img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .LibreriasSection section h2 {
+        width: 100%;
+        margin: 10px 0px;
+        font-size: 20px;
+    }
+
+    /* Revistas */
+    .revistasSection {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .revistasSection img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .revistasSection section h2 {
+        width: 100%;
+        margin: 10px 0px;
+        font-size: 20px;
+    }
+
+    /* Títulos de secciones */
+    .hr {
+        display: flex;
+        justify-content: center;
+        padding: 5px;
+    }
+
+    .hr p {
+        display: none;
+    }
+
+    .hr h4 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    /* Pie de página */
+    .pie {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .pie section {
+        margin-right: 0px;
+    }
+
+
+    .pie a {
+        margin-left: -37px;
+        padding-bottom: 5px;
+        font-size: 13px;
+        display: inline-block;
+        font-weight: bold;
+
+        /* Transición */
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    /* Animación al pasar el mouse */
+
+
+}
+
+.pie a:hover {
+    color: rgb(143, 72, 1);
+    transform: translateX(5px);
+}

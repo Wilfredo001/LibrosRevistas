@@ -1,0 +1,488 @@
+
+/* ============================= */
+/* ESTILOS GENERALES */
+/* ============================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1eb;
+    color: #333333;
+}
+
+/* ============================= */
+/* ENCABEZADO */
+/* ============================= */
+
+header {
+    background-color: #654321;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.encabezado {
+    max-width: 850px;
+    margin: auto;
+    animation: aparecer 1s ease;
+}
+
+.encabezado h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.encabezado p {
+    font-size: 18px;
+}
+
+.pequeno {
+    font-size: 14px !important;
+    letter-spacing: 3px;
+}
+
+/* ============================= */
+/* ANIMACIÓN DE APARICIÓN */
+/* ============================= */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================= */
+/* MENÚ DE NAVEGACIÓN */
+/* ============================= */
+
+nav {
+    background-color: #30231d;
+    text-align: center;
+    padding: 16px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    padding: 8px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #654321;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* ============================= */
+/* SECCIÓN DE INICIO */
+/* ============================= */
+
+.inicio {
+    background-color: #eadfd2;
+    text-align: center;
+    padding: 60px 20px;
+    animation: aparecer 0.8s ease;
+}
+
+.texto-inicio {
+    max-width: 800px;
+    margin: auto;
+}
+
+.texto-inicio h2 {
+    color: #654321;
+    font-size: 30px;
+}
+
+.texto-inicio p {
+    line-height: 1.7;
+}
+
+/* ============================= */
+/* SECCIÓN LIBROS Y DICCIONARIO */
+/* ============================= */
+
+.seccion {
+    padding: 55px 50px;
+    animation: aparecer 0.8s ease;
+}
+
+.seccion h2,
+.historia h2,
+.audio h2,
+.curiosidad h2 {
+    text-align: center;
+    color: #654321;
+    font-size: 30px;
+}
+
+.contenido {
+    max-width: 900px;
+    margin: 35px auto;
+    display: flex;
+    gap: 30px;
+}
+
+.texto {
+    background-color: white;
+    padding: 25px;
+    width: 60%;
+    box-shadow: 0 4px 10px #c9c1ba;
+}
+
+.texto p,
+.dato p,
+.contenido-tarjeta p {
+    line-height: 1.7;
+}
+
+.dato {
+    background-color: #654321;
+    color: white;
+    padding: 25px;
+    width: 40%;
+}
+
+/* Transiciones de los cuadros informativos */
+
+.texto,
+.dato {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.texto:hover,
+.dato:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px #c9c1ba;
+}
+
+/* ============================= */
+/* SECCIÓN MATERIALES DE LECTURA */
+/* ============================= */
+
+.historia {
+    background-color: #e8e0d7;
+    padding: 55px 50px;
+    animation: aparecer 0.8s ease;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 350px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px #c9c1ba;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Elevación de las tarjetas */
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px #b7a99b;
+}
+
+/* Animación de las imágenes */
+
+.tarjeta img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.tarjeta:hover img {
+    transform: scale(1.05);
+}
+
+.contenido-tarjeta {
+    padding: 22px;
+}
+
+.contenido-tarjeta h3 {
+    color: #654321;
+    font-size: 22px;
+}
+
+/* ============================= */
+/* SECCIÓN DE AUDIO */
+/* ============================= */
+
+.audio {
+    background-color: #654321;
+    color: white;
+    text-align: center;
+    padding: 55px 40px;
+    animation: aparecer 0.8s ease;
+}
+
+.audio h2 {
+    color: white;
+}
+
+.audio p {
+    line-height: 1.7;
+}
+
+.reproductor-audio {
+    max-width: 760px;
+    margin: 30px auto 15px;
+    padding: 25px 30px;
+    background-color: #f5f1eb;
+    border: 2px solid #eadfd2;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    text-align: left;
+    box-shadow: 0 6px 14px #30231d;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Efecto del reproductor */
+
+.reproductor-audio:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 18px #30231d;
+}
+
+.icono-audio {
+    width: 62px;
+    height: 62px;
+    min-width: 62px;
+    border-radius: 50%;
+    background-color: #654321;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.audio-info {
+    flex: 1;
+}
+
+.audio-info h3 {
+    margin: 0 0 6px;
+    color: #654321;
+    font-size: 21px;
+}
+
+.audio-info p {
+    margin: 0 0 15px;
+    color: #333333;
+    line-height: 1.5;
+}
+
+.audio-player {
+    width: 100%;
+    height: 42px;
+    accent-color: #654321;
+}
+
+.nota {
+    font-size: 13px;
+    color: #cfc7c1;
+}
+
+/* ============================= */
+/* SECCIÓN DE CURIOSIDADES */
+/* ============================= */
+
+.curiosidad {
+    padding: 55px 40px;
+    animation: aparecer 0.8s ease;
+}
+
+.tarjetas-pequenas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.tarjetas-pequenas div {
+    background-color: white;
+    width: 230px;
+    padding: 22px;
+    text-align: center;
+    border: 1px solid #d7dadd;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Efecto de las tarjetas pequeñas */
+
+.tarjetas-pequenas div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px #c9c1ba;
+}
+
+.tarjetas-pequenas h3 {
+    color: #654321;
+}
+
+/* ============================= */
+/* BOTÓN VOLVER AL INICIO */
+/* ============================= */
+
+.ruta-siguiente {
+    text-align: center;
+    padding: 42px 20px;
+    background-color: #eadfd2;
+    animation: aparecer 0.8s ease;
+}
+
+.ruta-siguiente p {
+    margin: 0 0 15px;
+    color: #765536;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.ruta-siguiente .boton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #654321;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.ruta-siguiente .boton:hover {
+    background-color: #30231d;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px #b7a99b;
+}
+
+/* ============================= */
+/* PIE DE PÁGINA */
+/* ============================= */
+
+footer {
+    background-color: #30231d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #cfc7c1;
+}
+
+/* ============================= */
+/* DISEÑO RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 700px) {
+
+    /* Organizar el contenido en una columna */
+
+    .contenido {
+        flex-direction: column;
+    }
+
+    .texto,
+    .dato {
+        width: auto;
+    }
+
+    .contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .tarjetas-pequenas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjetas-pequenas div {
+        width: auto;
+        max-width: 350px;
+    }
+
+    /* Adaptar el reproductor */
+
+    .reproductor-audio {
+        flex-direction: column;
+        text-align: center;
+        padding: 22px;
+    }
+
+    .audio-info {
+        width: 100%;
+    }
+
+    /* Ajustar espacios en pantallas pequeñas */
+
+    .seccion,
+    .historia {
+        padding: 40px 20px;
+    }
+
+    .curiosidad {
+        padding: 40px 20px;
+    }
+
+    .audio {
+        padding: 40px 20px;
+    }
+
+    .encabezado h1 {
+        font-size: 32px;
+    }
+
+    /* Organizar los enlaces del menú */
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 4px;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

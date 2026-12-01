@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planeta de Libros - Editoriales</title>
+    <link rel="stylesheet" href="../css/editoriales.css">
+    
+    <style>
+      
+        .carousel {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            background-color: #3e2723;
+        }
+        .carousel-inner {
+            display: flex;
+            width: 300%; /* 3 slides */
+            height: 100%;
+            animation: slide 12s infinite ease-in-out;
+        }
+        .carousel-item {
+            width: 33.333%;
+            height: 100%;
+            position: relative;
+        }
+        .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.7;
+        }
+        .carousel-caption {
+            position: absolute;
+            bottom: 20%;
+            left: 10%;
+            color: white;
+            background: rgba(62, 39, 35, 0.85);
+            padding: 15px 25px;
+            border-radius: 8px;
+            border-left: 4px solid #8d6e63;
+        }
+        .carousel-caption h5 {
+            font-size: 24px;
+            margin: 0 0 5px 0;
+            color: #f5efe6;
+        }
+        .carousel-caption p {
+            font-size: 14px;
+            margin: 0;
+            color: #e8dcca;
+        }
+
+        /* ===== ANIMACIÓN DEL CARRUSEL ===== */
+        @keyframes slide {
+            0%   { transform: translateX(0%); }
+            33%  { transform: translateX(-33.333%); }
+            66%  { transform: translateX(-66.666%); }
+            100% { transform: translateX(0%); }
+        }
+
+        /* Ocultamos las flechas y los indicadores porque ya no se usan */
+        .carousel-control, .carousel-indicators {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NUEVO HEADER TIPO DICCIONARIO CON LOGO ===== -->
+    <header id="header-diccionario">
+        <div class="header-contenido">
+            <img src="../imagenes/logo.png" alt="Logo Planeta de Libros" class="logo-header">
+            <div class="header-texto">
+                <p class="idioma">LITERATURA Y EDITORIALES</p>
+                <h1>Planeta de Libros</h1>
+                <p class="subtitulo">Las mejores editoriales y libros están aquí</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="Librerias.html">Inicio</a></li>
+            <li><a href="diccionario.html">Diccionario</a></li>
+            <li><a href="#novedades">Novedades</a></li>
+            <li><a href="detalle-editorial.html">Más Vendidos</a></li>
+            <li>
+                <a href="#editoriales-destacadas">Editoriales ▼</a>
+                <ul class="submenu">
+                    <li><a href="#">Planeta</a></li>
+                    <li><a href="#">Booket</a></li>
+                    <li><a href="#">Seix Barral</a></li>
+                    <li><a href="#">Planeta Junior</a></li>
+                </ul>
+            </li>
+            <li><a href="compra-editorial.html">Compra</a></li>
+            <li><a href="detalle-editorial.html">Suscríbete</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== CARRUSEL AUTOMÁTICO (SIN JS) ===== -->
+    <div class="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item">
+                <img src="../imagenes/libro1.png" alt="Libro 1">
+                <div class="carousel-caption">
+                    <h5>Disney. Alas de estrella</h5>
+                    <p>Allison Saft</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../imagenes/libro3.png" alt="Libro 3">
+                <div class="carousel-caption">
+                    <h5>El arte de ser nosotros</h5>
+                    <p>Inma Rubiales</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../imagenes/libro6.png" alt="Libro 6">
+                <div class="carousel-caption">
+                    <h5>Villanos. Un corazón roto</h5>
+                    <p>Disney</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SECCIÓN DE BIENVENIDA ===== -->
+    <div id="bienvenida" style="text-align: center; padding: 50px 20px; background-color: #f5efe6;">
+        <h2 style="color: #5d4037; font-size: 28px; margin-bottom: 20px;">Los libros forman nuestro conocimiento</h2>
+        <p style="color: #3e2723; max-width: 700px; margin: 0 auto 15px auto; line-height: 1.6;">Planeta de Libros es una obra de referencia para consultar libros y conocer sus autores y géneros.</p>
+        <p style="color: #3e2723; max-width: 700px; margin: 0 auto 25px auto; line-height: 1.6;">Conocer nuestra literatura nos permite comunicarnos mejor y comprender los textos que leemos.</p>
+        <a href="detalle-editorial.html" style="display: inline-block; background-color: #8d6e63; color: #f5efe6; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold;">Consultar un libro</a>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <h2 id="titulo-novedades" style="color: #5d4037; padding: 25px 0 10px 25px; font-size: 24px;">📚 NOVEDADES DE FICCIÓN Y NO FICCIÓN</h2>
+
+    <div id="novedades">
+        <div class="etiqueta-novedad">NOVEDAD</div>
+        <div class="libro-destacado">
+            <div class="info">
+                <h3>FRONTLINE</h3>
+                <p class="autor">Richard A. Knaak (Autor), Josh Elder (Autor), Ramanda Kamarga (Autor)</p>
+                <p>
+                    <span class="genero">FICCION</span>
+                    <span class="genero editorial">Soleil Productions</span>
+                </p>
+                <p class="descripcion"><strong>Un piloto Viking debe enfrentarse a su mentor —por la vida de toda una colonia. Un minero terrano descubre que la invasión Zerg tiene una causa… un niño de seis años con poderes psiónicos</strong></p>
+                <p class="descripcion">La brutal, oscura y fascinante guerra interestelar que conoces, contada desde los ojos de quienes la viven</p>
+                <a href="detalle-editorial.html" class="btn-comprar" style="display:inline-block; text-decoration:none; margin-top:10px;">Ver más</a>
+            </div>
+            <img src="../imagenes/ficcion.png" alt="Libro ficcion" class="logo">
+        </div>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <div id="editoriales-destacadas">
+        <h2>🏢 Nuestras editoriales</h2>
+        <div class="grid-editoriales">
+            <div class="editorial-logo">Planeta</div>
+            <div class="editorial-logo">CROSS BOOKS</div>
+            <div class="editorial-logo">Planeta Junior</div>
+            <div class="editorial-logo">booket</div>
+            <div class="editorial-logo">Seix Barral</div>
+            <div class="editorial-logo">Aquari</div>
+            <div class="editorial-logo">BOOKS</div>
+        </div>
+        <br><br>
+        <h3>Lista completa:</h3>
+        <ul>
+            <li><strong>Planeta</strong> - <em>La editorial más grande de habla hispana</em></li>
+            <li><big>Aquari</big> <small>(editorial asociada)</small></li>
+            <li><big>Booket</big> - Libros de bolsillo</li>
+            <li><big>Seix Barral</big> - Literatura de calidad</li>
+            <li><big>Planeta Junior</big> - Literatura infantil y juvenil</li>
+        </ul>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <div id="mapa">
+        <h2>📍 Encuentra nuestra tienda</h2>
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-77.0500%2C-12.0500%2C-77.0200%2C-12.0200&layer=mapnik" width="500" height="250" title="Mapa tienda Planeta de Libros"></iframe>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <footer id="footer">
+        <div class="footer-contenedor">
+            <div class="footer-enlaces">
+                <a href="#">Libros</a>
+                <a href="#">Más vendidos</a>
+                <a href="#">Recomendados</a>
+                <a href="#">Editoriales</a>
+                <a href="#">Autores</a>
+                <a href="#">Audiobooks</a>
+                <a href="#">Tienda Digital</a>
+                <a href="#">Feria del Libro</a>
+            </div>
+            <p class="footer-copyright"><strong>© 2026 Planeta de Libros Perú</strong> | Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

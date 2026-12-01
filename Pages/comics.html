@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comic World - Editoriales de Cómics</title>
+    <link rel="stylesheet" href="../css/comics.css">
+</head>
+<body>
+
+    <!-- ===== NUEVO HEADER TIPO DICCIONARIO CON LOGO ===== -->
+    <header id="header-diccionario">
+        <div class="header-contenido">
+            <img src="../imagenes/logo.png" alt="Logo Comic World" class="logo-header">
+            <div class="header-texto">
+                <p class="idioma">CÓMICS Y NOVELAS GRÁFICAS</p>
+                <h1>Comic World</h1>
+                <p class="subtitulo">El universo de los cómics y novelas gráficas</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="Librerias.html">Inicio</a></li>
+            <li><a href="#destacado">Destacado</a></li>
+            <li><a href="detalle-comic.html">Explorar</a></li>
+            <li>
+                <a href="#editoriales">Editoriales ▼</a>
+                <ul class="submenu">
+                    <li><a href="#">DC Comics</a></li>
+                    <li><a href="#">Marvel</a></li>
+                    <li><a href="#">Image</a></li>
+                    <li><a href="#">Dark Horse</a></li>
+                </ul>
+            </li>
+            <li><a href="compra-comic.html">Compra</a></li>
+            <li><a href="detalle-comic.html">Detalle</a></li>
+            <li><a href="">Suscríbete</a></li>
+        </ul>
+    </nav>
+
+    <!-- MARQUEE -->
+    <marquee>💥 Comic World - El universo de los cómics y novelas gráficas</marquee>
+
+    <!-- ===== SECCIÓN DESTACADA ===== -->
+    <div id="destacado">
+        <div class="contenedor-destacado">
+            <h2>🔥 CÓMIC DESTACADO DE LA SEMANA</h2>
+            <div class="comic-destacado">
+                <img src="../imagenes/imagen101.png" alt="Comic destacado" class="img-destacada">
+                <div class="info-destacado">
+                    <h3>SPIDER-MAN: ACROSS THE SPIDER-VERSE</h3>
+                    <p class="autor">Dan Slott, Olivier Coipel</p>
+                    <p><span class="etiqueta">MARVEL</span> <span class="etiqueta">SUPERHÉROES</span></p>
+                    <p class="descripcion">Miles Morales se embarca en una aventura a través del multiverso para salvar a sus seres queridos.</p>
+                    <a href="detalle-comic.html" class="btn-comprar" style="display:inline-block; text-decoration:none; margin-top:10px;">Ver más</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <!-- ===== MÁS VENDIDOS ===== -->
+    <div id="mas-vendidos">
+        <h2>🏆 TOP 6 MÁS VENDIDOS</h2>
+        <div class="grid-comics">
+            <div class="comic-card">
+                <img src="../imagenes/imagen101.png" alt="Comic 1" class="img-comic">
+                <p class="nombre-comic">Spider-Verse</p>
+                <p class="autor-comic">Dan Slott</p>
+                <p><span class="genero">MARVEL</span></p>
+                <input type="button" class="btn-comprar-tabla" value="Comprar">
+            </div>
+            <div class="comic-card">
+                <img src="../imagenes/imagen102.png" alt="Comic 2" class="img-comic">
+                <p class="nombre-comic">Batman: Hush</p>
+                <p class="autor-comic">Jeph Loeb</p>
+                <p><span class="genero">DC</span></p>
+                <input type="button" class="btn-comprar-tabla" value="Comprar">
+            </div>
+            <div class="comic-card">
+                <img src="../imagenes/imagen103.png" alt="Comic 3" class="img-comic">
+                <p class="nombre-comic">The Walking Dead</p>
+                <p class="autor-comic">Kirkman</p>
+                <p><span class="genero">IMAGE</span></p>
+                <input type="button" class="btn-comprar-tabla" value="Comprar">
+            </div>
+            <div class="comic-card">
+                <img src="../imagenes/imagen104.png" alt="Comic 4" class="img-comic">
+                <p class="nombre-comic">Watchmen</p>
+                <p class="autor-comic">Alan Moore</p>
+                <p><span class="genero">DC</span></p>
+                <input type="button" class="btn-comprar-tabla" value="Comprar">
+            </div>
+            <div class="comic-card">
+                <img src="../imagenes/imagen105.png" alt="Comic 5" class="img-comic">
+                <p class="nombre-comic">Saga</p>
+                <p class="autor-comic">B. K. Vaughan</p>
+                <p><span class="genero">IMAGE</span></p>
+                <input type="button" class="btn-comprar-tabla" value="Comprar">
+            </div>
+            <div class="comic-card">
+                <img src="../imagenes/imagen106.png" alt="Comic 6" class="img-comic">
+                <p class="nombre-comic">V de Vendetta</p>
+                <p class="autor-comic">Alan Moore</p>
+                <p><span class="genero">DC</span></p>
+                <input type="button" class="btn-comprar-tabla" value="Comprar">
+            </div>
+        </div>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <!-- ===== EDITORIALES ===== -->
+    <div id="editoriales">
+        <h2>🏢 NUESTRAS EDITORIALES</h2>
+        <div class="editoriales-grid">
+            <span class="editorial">DC Comics</span>
+            <span class="editorial">MARVEL</span>
+            <span class="editorial">IMAGE</span>
+            <span class="editorial">Dark Horse</span>
+            <span class="editorial">IDW</span>
+            <span class="editorial">BOOM!</span>
+        </div>
+        <br>
+        <ul>
+            <li><strong>DC Comics</strong> - <em>Los superhéroes más icónicos</em></li>
+            <li><big>Marvel</big> <small>Spider-Man, X-Men, Avengers</small></li>
+            <li><big>Image</big> - <em>Cómics independientes</em></li>
+            <li><del>WildStorm</del> <small>(cerrada)</small></li>
+            <li><sup>Dark Horse</sup> - Hellboy, Star Wars</li>
+            <li><sub>IDW</sub> - TMNT, Transformers</li>
+        </ul>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <!-- ===== MAPA ===== -->
+    <div id="mapa">
+        <h2>📍 ENCUENTRA NUESTRA TIENDA</h2>
+        <video controls autoplay muted loop>
+            <source src="../imagenes/comicon.mp4" type="video/mp4">
+            Tu navegador no soporta la etiqueta de video.
+        </video>
+    </div>
+
+    <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 0;">
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <div class="footer-contenedor">
+            <div class="footer-enlaces">
+                <a href="#">Inicio</a>
+                <a href="#">Cómics</a>
+                <a href="#">Más vendidos</a>
+                <a href="#">Editoriales</a>
+                <a href="#">Autores</a>
+                <a href="#">Tienda</a>
+            </div>
+            <p class="footer-copyright"><strong>© 2026 Comic World</strong> | Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

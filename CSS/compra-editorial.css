@@ -1,0 +1,264 @@
+/* ==========================================
+   ESTILOS ESPECÍFICOS PARA COMPRA-EDITORIAL.CSS
+   ========================================== */
+
+/* --- 1. MENÚ HAMBURGUESA Y NAVBAR RESPONSIVE --- */
+.menu-hamburguesa {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+}
+.menu-hamburguesa span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #e8dcca;
+    transition: 0.3s;
+}
+
+.carrito-icono {
+    color: #e8dcca;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+}
+.carrito-icono span {
+    background: #ff6b35;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 7px;
+    font-size: 12px;
+}
+
+/* --- 2. GRID DE TIENDA --- */
+.grid-tienda {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+.producto-card {
+    background: #fff;
+    border: 1px solid #d7ccc8;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+.producto-img {
+    width: 120px;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+.producto-precio {
+    color: #ff6b35;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.btn-agregar {
+    background: #8d6e63;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+.btn-agregar:hover {
+    background: #5d4037;
+}
+.btn-detalle {
+    background: transparent;
+    color: #8d6e63;
+    border: 1px solid #8d6e63;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 8px;
+    font-size: 12px;
+    transition: all 0.3s;
+}
+.btn-detalle:hover {
+    background: #f5efe6;
+}
+
+/* --- 3. VENTANA MODAL --- */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    align-items: center;
+    justify-content: center;
+}
+.modal-contenido {
+    background-color: #f5efe6;
+    padding: 25px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+}
+.cerrar-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #5d4037;
+}
+.modal-img {
+    width: 150px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+/* --- 4. CARRUSEL DOM --- */
+.carrusel-dom-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.carrusel-dom {
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid #d7ccc8;
+    border-radius: 8px;
+    background: #fff;
+}
+.recomendado-card {
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    color: #5d4037;
+    display: none;
+}
+.recomendado-card.activo {
+    display: block;
+}
+.btn-nav {
+    background: #8d6e63;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+.btn-nav:hover {
+    background: #5d4037;
+}
+
+/* --- 5. PANEL LATERAL DEL CARRITO --- */
+.panel-carrito {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 300px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.2);
+    z-index: 3000;
+    transition: right 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+}
+.panel-carrito.abierto {
+    right: 0;
+}
+.panel-header {
+    background: #5d4037;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.panel-header h3 { margin: 0; }
+.cerrar-carrito { font-size: 24px; cursor: pointer; }
+.panel-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+.panel-footer {
+    padding: 15px;
+    border-top: 1px solid #d7ccc8;
+    background: #f5efe6;
+}
+
+/* --- 6. ESTILOS DE PAGO Y ÉXITO --- */
+.item-carrito {
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 10px; 
+    padding: 8px; 
+    border-bottom: 1px solid #eee;
+    border-radius: 4px;
+    transition: all 0.4s ease;
+}
+.resumen-pago {
+    margin-top: 20px;
+    padding: 15px;
+    background: #28a745;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    display: none;
+    box-shadow: 0 4px 10px rgba(40, 167, 69, 0.4);
+}
+.resumen-pago.visible {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- 7. RESPONSIVE (MEDIA QUERIES) --- */
+@media screen and (max-width: 768px) {
+    .menu-hamburguesa { display: flex; }
+    #menu-principal {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: #3e2723;
+        padding: 20px;
+        z-index: 1500;
+    }
+    #menu-principal.activo { display: flex; }
+    .navbar { position: relative; padding: 15px 20px; justify-content: space-between; }
+    .navbar ul li a { font-size: 16px; padding: 10px 0; }
+    .carrito-icono { position: relative; right: auto; top: auto; }
+}

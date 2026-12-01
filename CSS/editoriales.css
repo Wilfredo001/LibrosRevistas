@@ -1,0 +1,692 @@
+/* CSS Externo - Estilos para Planeta de Libros */
+
+/* Reinicia todos los márgenes, paddings y el modelo de caja */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales para todo el cuerpo de la página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5efe6;
+    /* Beige claro */
+    color: #3e2723;
+    /* Texto oscuro */
+}
+
+/* ===== NUEVO HEADER TIPO DICCIONARIO CON LOGO ===== */
+#header-diccionario {
+    background-color: #5d4037;
+    /* Café medio */
+    padding: 30px 20px;
+    color: #f5efe6;
+}
+
+.header-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-contenido .logo-header {
+    height: 80px;
+    width: auto;
+    display: block;
+}
+
+.header-texto {
+    text-align: left;
+}
+
+#header-diccionario .idioma {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #d7ccc8;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+}
+
+#header-diccionario h1 {
+    font-size: 38px;
+    color: #ffffff;
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+#header-diccionario .subtitulo {
+    font-size: 16px;
+    color: #e8dcca;
+    font-style: italic;
+    margin: 0;
+}
+
+/* ===== NAVBAR (Flexbox) ===== */
+.navbar {
+    background-color: #3e2723;
+    /* Café muy oscuro */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #8d6e63;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    color: #e8dcca;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    transition: color 0.3s;
+    padding: 5px 0;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar ul li a:hover {
+    color: #ffffff;
+    border-bottom: 2px solid #a1887f;
+}
+
+/* ===== SUBMENÚ DESPLEGABLE ===== */
+.navbar ul li .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #5d4037;
+    min-width: 180px;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    flex-direction: column;
+    gap: 0;
+    border: 1px solid #8d6e63;
+    border-top: none;
+}
+
+.navbar ul li:hover .submenu {
+    display: flex;
+}
+
+.navbar ul li .submenu li {
+    width: 100%;
+}
+
+.navbar ul li .submenu li a {
+    color: #e8dcca;
+    padding: 10px 20px;
+    font-size: 13px;
+    text-align: left;
+    display: block;
+    border-bottom: none;
+}
+
+.navbar ul li .submenu li a:hover {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    border-bottom: none;
+}
+
+/* ===== FRAMEWORK CSS - CARRUCEL (Nativo con Flechas) ===== */
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    background-color: #3e2723;
+}
+
+.carousel-inner {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+    width: 33.333%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+.carousel-caption {
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+    color: white;
+    background: rgba(62, 39, 35, 0.85);
+    padding: 15px 25px;
+    border-radius: 8px;
+    border-left: 4px solid #8d6e63;
+}
+
+.carousel-caption h5 {
+    font-size: 24px;
+    margin: 0 0 5px 0;
+    color: #f5efe6;
+}
+
+.carousel-caption p {
+    font-size: 14px;
+    margin: 0;
+    color: #e8dcca;
+}
+
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(62, 39, 35, 0.8);
+    color: #f5efe6;
+    border: 2px solid #8d6e63;
+    font-size: 30px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background 0.3s;
+    user-select: none;
+    z-index: 10;
+}
+
+.carousel-control:hover {
+    background: #5d4037;
+}
+
+.carousel-control.prev {
+    left: 20px;
+}
+
+.carousel-control.next {
+    right: 20px;
+}
+
+.carousel-indicators {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.carousel-indicators span {
+    width: 12px;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.carousel-indicators span.active {
+    background: #f5efe6;
+}
+
+/* ===== SECCIONES ===== */
+#novedades {
+    background-color: #ffffff;
+    border-left: 5px solid #8d6e63;
+    padding: 20px 25px;
+    margin: 0 20px 20px 20px;
+    border-radius: 8px;
+}
+
+#novedades h3,
+#novedades .autor {
+    color: #3e2723;
+}
+
+#novedades .genero {
+    background-color: #8d6e63;
+    color: #f5efe6;
+}
+
+#novedades .genero.editorial {
+    background-color: #5d4037;
+}
+
+#novedades .descripcion {
+    color: #5d4037;
+}
+
+#novedades .descripcion strong {
+    color: #8d6e63;
+}
+
+#novedades .btn-comprar {
+    background-color: #8d6e63;
+    color: #f5efe6;
+}
+
+#novedades .btn-comprar:hover {
+    background-color: #5d4037;
+}
+
+#mas-vendidos {
+    background-color: #e8dcca;
+    padding: 30px 0;
+}
+
+#mas-vendidos h2 {
+    color: #5d4037;
+    padding-left: 25px;
+}
+
+/* ===== GRID DE LIBROS (Más Vendidos) ===== */
+.grid-libros {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.libro-card {
+    text-align: center;
+    padding: 15px 10px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 8px;
+    border: 1px solid #d7ccc8;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.libro-card .img-libro {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+    border-radius: 4px;
+}
+
+.libro-card .nombre-libro {
+    font-weight: bold;
+    color: #3e2723;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.libro-card .autor-libro {
+    color: #5d4037;
+    font-size: 12px;
+    margin: 3px 0;
+}
+
+.libro-card .genero-tabla {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    display: inline-block;
+    margin: 5px 0 8px 0;
+}
+
+.btn-comprar-tabla {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-comprar-tabla:hover {
+    background-color: #5d4037;
+}
+
+/* ===== GRID DE EDITORIALES ===== */
+.grid-editoriales {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.editorial-logo {
+    background-color: #f5efe6;
+    color: #3e2723;
+    border: 1px solid #d7ccc8;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+}
+
+#editoriales-destacadas {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    margin: 0 20px 20px 20px;
+    border-radius: 8px;
+}
+
+#editoriales-destacadas h2,
+#editoriales-destacadas h3 {
+    color: #5d4037;
+}
+
+#editoriales-destacadas ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#editoriales-destacadas ul li {
+    padding: 6px 0;
+    border-bottom: 1px solid #e8dcca;
+    font-size: 14px;
+}
+
+#editoriales-destacadas ul li strong {
+    color: #8d6e63;
+}
+
+#suscripcion {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    margin: 0 20px 20px 20px;
+    border-radius: 8px;
+}
+
+#suscripcion h2 {
+    color: #5d4037;
+}
+
+fieldset {
+    border: 2px solid #8d6e63;
+    background-color: #f5efe6;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin: 10px 0;
+}
+
+legend {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    padding: 5px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    border: 1px solid #d7ccc8;
+    background-color: #ffffff;
+    color: #3e2723;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="submit"] {
+    background-color: #8d6e63;
+    color: #f5efe6;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="submit"]:hover {
+    background-color: #5d4037;
+}
+
+input[type="reset"] {
+    background-color: #7f8c8d;
+    color: #ffffff;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="reset"]:hover {
+    background-color: #6c7a7a;
+}
+
+#mapa {
+    background-color: #e8dcca;
+    padding: 20px 25px;
+    margin: 0 20px 20px 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#mapa h2 {
+    color: #5d4037;
+}
+
+#mapa iframe {
+    border: 3px solid #8d6e63;
+    border-radius: 8px;
+}
+
+/* ===== FOOTER CAFÉ ===== */
+#footer {
+    background-color: #3e2723;
+    color: #e8dcca;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+#footer .footer-contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#footer .footer-enlaces {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    margin-bottom: 20px;
+}
+
+#footer .footer-enlaces a {
+    color: #d7ccc8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#footer .footer-enlaces a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+#footer .footer-copyright {
+    color: #7f8c8d;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+#footer .footer-copyright strong {
+    color: #a1887f;
+}
+
+/* ===== HR (Línea horizontal) ===== */
+hr {
+    border: none;
+    border-top: 2px solid #d7ccc8;
+    margin: 0;
+}
+
+/* ===== ENLACES ===== */
+a {
+    color: #8d6e63;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #5d4037;
+    text-decoration: underline;
+}
+
+/* ===== PÁRRAFOS Y ETIQUETAS BÁSICAS ===== */
+p {
+    margin: 5px 0;
+}
+
+strong {
+    color: #8d6e63;
+}
+
+em {
+    color: #5d4037;
+    font-style: italic;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+h2 {
+    color: #5d4037;
+    font-size: 1.5em;
+}
+
+h3 {
+    color: #3e2723;
+    font-size: 1.2em;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media screen and (max-width: 1024px) {
+    .grid-libros {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-texto {
+        text-align: center;
+    }
+
+    .header-contenido .logo-header {
+        height: 60px;
+    }
+
+    #header-diccionario h1 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .navbar ul li .submenu {
+        position: static;
+        display: none;
+        width: 100%;
+        box-shadow: none;
+        border: none;
+        background-color: transparent;
+        padding-left: 20px;
+    }
+
+    .navbar ul li:hover .submenu {
+        display: block;
+    }
+
+    .grid-libros {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #novedades .libro-destacado {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .carousel {
+        height: 250px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #header-diccionario h1 {
+        font-size: 22px;
+    }
+
+    .navbar ul li a {
+        font-size: 11px;
+    }
+
+    .grid-libros {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-editoriales {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel {
+        height: 200px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 16px;
+    }
+
+    .carousel-caption p {
+        font-size: 12px;
+    }
+
+    .carousel-control {
+        font-size: 20px;
+        padding: 8px 14px;
+    }
+}
