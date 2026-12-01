@@ -6,7 +6,7 @@ menuToggle.addEventListener("click", function () {
     menuToggle.setAttribute("aria-expanded", String(isOpen));
 });
 const imagenes={
-    imagen: "../img/Categorias/LibreriaCervantes.jpg"
+    imagen: "../Img/Categorias/LibreriaCervantes.jpg"
 };
 document.getElementById("img").src = imagenes.imagen;
 // Arreglo bidimensional de solicitudes de ejemplo: [código, tipo, estado].

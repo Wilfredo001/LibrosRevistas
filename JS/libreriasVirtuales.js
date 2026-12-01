@@ -4,7 +4,7 @@ const imagePaths = {
 
     novedades: {
         sapiens: "../Img/Div/animalesDioses.jpeg",
-        habitos: "../img/Div/habitosA.jpeg",
+        habitos: "../Img/Div/habitosA.jpeg",
         principito: "../Img/Div/principito.jpeg"
     },
 
