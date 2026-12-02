@@ -201,6 +201,7 @@ document.addEventListener("DOMContentLoaded", function() {
         ventanaBoleta.document.close();
     }
 
+    
     // --- 6. BUSCADOR Y ATRIBUTOS HTML ---
     const inputBuscador = document.getElementById("input-buscador");
     const btnBuscar = document.getElementById("btn-buscar");
@@ -208,35 +209,41 @@ document.addEventListener("DOMContentLoaded", function() {
     const productos = document.querySelectorAll(".producto-card");
 
     function filtrarComics() {
-        const textoBusqueda = inputBuscador.value.toLowerCase();
+        const textoBusqueda = inputBuscador.value.trim().toLowerCase();
         let encontrados = 0;
 
         productos.forEach(producto => {
-            const titulo = producto.querySelector("h3").innerText.toLowerCase();
-            
+            const titulo = producto.querySelector("h3").textContent.toLowerCase();
+
             if (titulo.includes(textoBusqueda)) {
-                producto.style.display = "block";
+                producto.style.display = "";
                 encontrados++;
             } else {
                 producto.style.display = "none";
             }
         });
 
-        // MOSTRAR RESULTADO DE ATRIBUTOS HTML
+        // Mostrar resultado de la búsqueda
         const tipoInput = inputBuscador.getAttribute("type");
         const idInput = inputBuscador.getAttribute("id");
-        const valorInput = inputBuscador.getAttribute("value") || inputBuscador.value;
-        
+        const valorInput = inputBuscador.value;
+
         divResultado.innerHTML = `
             <span>Resultado: ${encontrados} cómic(s) encontrado(s).</span><br>
             <span style="color: #5d4037; font-size: 11px;">
-                Atributos del buscador -> ID: ${idInput} | Type: ${tipoInput} | Value: "${valorInput}"
+                Atributos del buscador -> ID: ${idInput} |
+                Type: ${tipoInput} |
+                Value: "${valorInput}"
             </span>
         `;
     }
 
+    // Buscar al presionar el botón
     btnBuscar.addEventListener("click", filtrarComics);
-    inputBuscador.addEventListener("keyup", filtrarComics);
+
+    // Buscar mientras se escribe
+    inputBuscador.addEventListener("input", filtrarComics);
+
 
     // --- BONUS: MANIPULACIÓN DE BODY STYLE ---
     const logo = document.querySelector(".logo-header");
