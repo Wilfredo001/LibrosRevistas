@@ -9,7 +9,6 @@
 </head>
 <body>
 
-    <!-- ===== HEADER ===== -->
     <header id="header-diccionario">
         <div class="header-contenido">
             <img src="../Img/icono/libroHeader.png" alt="Logo Comic World" class="logo-header">
@@ -21,92 +20,42 @@
         </div>
     </header>
 
-    <!-- ===== NAVBAR CON MENÚ HAMBURGUESA ===== -->
+    <!-- ===== NAVBAR ===== -->
     <nav class="navbar">
         <div class="menu-hamburguesa" id="btn-hamburguesa">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
         </div>
-        
         <ul id="menu-principal">
             <li><a href="comics.html">Inicio</a></li>
             <li><a href="comics.html#destacado">Destacado</a></li>
             <li><a href="detalle-comic.html">Explorar</a></li>
-            <li><a href="compra-comic.html" style="color: #ff6b35;">Comprar</a></li>
+            <li><a href="compra-comic.html" class="activo">Comprar</a></li>
             <li><a href="detalle-comic.html">Suscríbete</a></li>
         </ul>
-        
         <div class="carrito-icono" id="btn-carrito">
             🛒 <span id="contador-carrito">0</span>
         </div>
     </nav>
 
     <!-- ===== CONTENIDO PRINCIPAL ===== -->
-    <div class="container" style="max-width: 1200px; margin: 20px auto; padding: 0 20px;">
-        
+    <div class="container">
         <h2 class="titulo-tienda">🛍️ Tienda de Cómics</h2>
-        <p style="text-align: center; color: #5d4037; margin-bottom: 20px;">Selecciona tus cómics favoritos y añádelos al carrito.</p>
+        <p class="subtitulo-tienda">Selecciona tus cómics favoritos y añádelos al carrito.</p>
 
-        <!-- ===== BUSCADOR CON ATRIBUTOS HTML ===== -->
-        <div class="buscador-container" style="max-width: 600px; margin: 0 auto 30px auto; background: #fff; padding: 15px; border-radius: 8px; border: 1px solid #d7ccc8; text-align: center;">
-            <label for="input-buscador" style="font-weight: bold; color: #5d4037; display: block; margin-bottom: 10px;">🔍 Buscar Cómic:</label>
-            <input type="text" id="input-buscador" name="buscador" placeholder="Escribe el nombre (ej. Spider)..." style="width: 70%; padding: 10px; border: 1px solid #8d6e63; border-radius: 5px;">
-            <input type="button" id="btn-buscar" value="Buscar" style="background: #8d6e63; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; margin-left: 5px;">
-            
-            <!-- Aquí se mostrará el resultado de los atributos HTML -->
-            <div id="resultado-busqueda" style="margin-top: 10px; font-size: 13px; color: #28a745; font-weight: bold; min-height: 20px;"></div>
-        </div>
-        <!-- ===== FIN DEL BUSCADOR ===== -->
-
-        <!-- Grid de Productos -->
-        <div class="grid-tienda" id="lista-productos">
-            
-            <!-- Producto 1 -->
-            <div class="producto-card">
-                <img src="../imagenes/imagen101.png" alt="Spider-Verse" class="producto-img">
-                <h3>Spider-Verse</h3>
-                <p class="producto-precio">S/ 45.00</p>
-                <button class="btn-agregar" onclick="agregarAlCarrito('Spider-Verse', 45)">Añadir al carrito</button>
-                <button class="btn-detalle" onclick="abrirModal(this)">Ver detalles</button>
-                <div class="info-oculta" style="display: none;">
-                    <p>Miles Morales se embarca en una aventura a través del multiverso para salvar a sus seres queridos.</p>
-                    <p><strong>Autor:</strong> Dan Slott</p>
-                </div>
-            </div>
-
-            <!-- Producto 2 -->
-            <div class="producto-card">
-                <img src="../imagenes/imagen102.png" alt="Batman: Hush" class="producto-img">
-                <h3>Batman: Hush</h3>
-                <p class="producto-precio">S/ 55.00</p>
-                <button class="btn-agregar" onclick="agregarAlCarrito('Batman: Hush', 55)">Añadir al carrito</button>
-                <button class="btn-detalle" onclick="abrirModal(this)">Ver detalles</button>
-                <div class="info-oculta" style="display: none;">
-                    <p>Un misterioso nuevo villano llamado Hush comienza a acosar a Batman.</p>
-                    <p><strong>Autor:</strong> Jeph Loeb</p>
-                </div>
-            </div>
-
-            <!-- Producto 3 -->
-            <div class="producto-card">
-                <img src="../imagenes/imagen103.png" alt="The Walking Dead" class="producto-img">
-                <h3>The Walking Dead</h3>
-                <p class="producto-precio">S/ 40.00</p>
-                <button class="btn-agregar" onclick="agregarAlCarrito('The Walking Dead', 40)">Añadir al carrito</button>
-                <button class="btn-detalle" onclick="abrirModal(this)">Ver detalles</button>
-                <div class="info-oculta" style="display: none;">
-                    <p>La historia de Rick Grimes y su lucha por sobrevivir en un mundo post-apocalíptico.</p>
-                    <p><strong>Autor:</strong> Robert Kirkman</p>
-                </div>
-            </div>
-
+        <!-- Buscador -->
+        <div class="buscador-container">
+            <label for="input-buscador" class="buscador-label">🔍 Buscar Cómic:</label>
+            <input type="text" id="input-buscador" name="buscador" placeholder="Escribe el nombre (ej. Spider)..." class="buscador-input">
+            <input type="button" id="btn-buscar" value="Buscar" class="buscador-btn">
+            <div id="resultado-busqueda" class="resultado-busqueda"></div>
         </div>
 
-        <!-- ===== CARRUSEL RECOMENDADOS ===== -->
-        <hr style="border: none; border-top: 2px solid #d7ccc8; margin: 40px 0;">
+        <!-- Grid de Productos (se llena desde JS) -->
+        <div class="grid-tienda" id="lista-productos"></div>
+
+        <!-- Carrusel -->
+        <hr class="separador">
         <h2 class="titulo-tienda">⭐ Recomendados para ti</h2>
-        
         <div class="carrusel-dom-container">
             <button class="btn-nav" onclick="moverCarrusel('anterior')">◀</button>
             <div class="carrusel-dom" id="carrusel-recomendados">
@@ -117,34 +66,143 @@
             </div>
             <button class="btn-nav" onclick="moverCarrusel('siguiente')">▶</button>
         </div>
-
     </div>
 
-    <!-- ===== VENTANA MODAL ===== -->
+    <!-- ===== MODAL DETALLE ===== -->
     <div id="mi-modal" class="modal">
         <div class="modal-contenido">
             <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
             <h2 id="modal-titulo">Título del Cómic</h2>
             <img id="modal-imagen" src="" alt="Portada" class="modal-img">
             <div id="modal-descripcion"></div>
-            <button class="btn-agregar" style="margin-top: 15px; width: 100%;" onclick="cerrarModal()">Cerrar</button>
+            <button class="btn-agregar modal-btn-cerrar" onclick="cerrarModal()">Cerrar</button>
         </div>
     </div>
 
-    <!-- ===== PANEL DEL CARRITO ===== -->
+    <!-- ===== PANEL CARRITO ===== -->
     <div id="panel-carrito" class="panel-carrito">
         <div class="panel-header">
             <h3>Tu Carrito</h3>
             <span class="cerrar-carrito" onclick="toggleCarrito()">&times;</span>
         </div>
         <div id="lista-carrito" class="panel-body">
-            <p style="text-align: center; color: #888;">El carrito está vacío.</p>
+            <p class="carrito-vacio">El carrito está vacío.</p>
         </div>
         <div class="panel-footer">
             <p><strong>Total: S/ <span id="total-carrito">0.00</span></strong></p>
-            <button class="btn-agregar" style="width: 100%;" onclick="procesarPago()">Pagar ahora</button>
+            <button class="btn-agregar" onclick="procesarPago()">Pagar ahora</button>
         </div>
     </div>
+
+    <!-- ============================================================ -->
+    <!-- ===== BOTÓN FLOTANTE CRUD ================================== -->
+    <!-- ============================================================ -->
+    <button id="btn-crud-flotante" onclick="abrirAdmin()" title="Gestionar Productos (CRUD)">
+        <span class="crud-icon">🗄️</span>
+        <span class="crud-texto">CRUD</span>
+        <span class="crud-badge" id="crud-badge">3</span>
+    </button>
+
+    <!-- ============================================================ -->
+    <!-- ===== PANEL LATERAL CRUD =================================== -->
+    <!-- ============================================================ -->
+    <div id="overlay-crud" class="overlay-crud" onclick="cerrarAdmin()"></div>
+
+    <aside id="panel-crud" class="panel-crud">
+        <!-- Header -->
+        <div class="crud-header">
+            <div>
+                <h2 class="crud-titulo">🗄️ CRUD DE PRODUCTOS</h2>
+                <p class="crud-subtitulo">Create · Read · Update · Delete</p>
+            </div>
+            <button class="crud-cerrar" onclick="cerrarAdmin()">&times;</button>
+        </div>
+
+        <!-- Leyenda CRUD -->
+        <div class="crud-leyenda">
+            <span class="tag tag-c">C · Crear</span>
+            <span class="tag tag-r">R · Leer</span>
+            <span class="tag tag-u">U · Editar</span>
+            <span class="tag tag-d">D · Eliminar</span>
+        </div>
+
+        <!-- Estadísticas -->
+        <div class="crud-stats" id="crud-stats">
+            <div class="stat-card">
+                <span class="stat-label">Total</span>
+                <span class="stat-value" id="stat-total">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Precio prom.</span>
+                <span class="stat-value" id="stat-promedio">S/ 0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Más caro</span>
+                <span class="stat-value" id="stat-caros">S/ 0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Más barato</span>
+                <span class="stat-value" id="stat-baratos">S/ 0</span>
+            </div>
+        </div>
+
+        <!-- Formulario CREATE / UPDATE -->
+        <div class="crud-form">
+            <h3 id="form-titulo" class="form-titulo">
+                <span class="tag tag-c">CREATE</span> Nuevo Producto
+            </h3>
+            <input type="hidden" id="form-id">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Nombre *</label>
+                    <input type="text" id="form-nombre" placeholder="Ej. Spider-Verse">
+                </div>
+                <div class="form-group">
+                    <label>Precio (S/) *</label>
+                    <input type="number" id="form-precio" step="0.01" min="0" placeholder="45.00">
+                </div>
+            </div>
+            <div class="form-group">
+                <label>URL de Imagen</label>
+                <input type="text" id="form-imagen" placeholder="../imagenes/imagen101.png">
+            </div>
+            <div class="form-group">
+                <label>Descripción</label>
+                <textarea id="form-descripcion" rows="2" placeholder="Sinopsis..."></textarea>
+            </div>
+            <div class="form-group">
+                <label>Autor</label>
+                <input type="text" id="form-autor" placeholder="Ej. Dan Slott">
+            </div>
+            <div class="form-acciones">
+                <button id="btn-guardar" onclick="guardarProducto()" class="btn-crud btn-crud-guardar">💾 Guardar</button>
+                <button onclick="limpiarFormulario()" class="btn-crud btn-crud-cancelar">✖ Cancelar</button>
+                <button onclick="restaurarDatos()" class="btn-crud btn-crud-restaurar" title="Volver a los datos originales">🔄 Restaurar</button>
+            </div>
+        </div>
+
+        <!-- Tabla READ / DELETE / UPDATE -->
+        <div class="crud-tabla-wrap">
+            <h3 class="form-titulo">
+                <span class="tag tag-r">READ</span> Productos en la base de datos
+            </h3>
+            <table class="crud-tabla">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Img</th>
+                        <th>Nombre</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-productos"></tbody>
+            </table>
+        </div>
+    </aside>
+
+    <!-- ===== TOAST CONTAINER ===== -->
+    <div id="toast-container" class="toast-container"></div>
 
     <!-- ===== FOOTER ===== -->
     <footer id="footer">
