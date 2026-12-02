@@ -37,7 +37,7 @@ menuToggle.addEventListener("click", function () {
 });
 
 // Catálogo de 9 libros.
-const books = [
+let books = JSON.parse(localStorage.getItem("librosVirtuales")) || [
     [1, "Cien años de soledad", "Novela", 65, "La historia de la familia Buendía a través de varias generaciones en el pueblo ficticio de Macondo.", "Gabriel García Márquez"],
     [2, "El principito", "Novela", 35, "Un pequeño príncipe viaja por distintos planetas y descubre reflexiones sobre la amistad, el amor y la vida.", "Antoine de Saint-Exupéry"],
     [3, "Don Quijote de la Mancha", "Novela", 75, "Las aventuras de Alonso Quijano, quien decide convertirse en caballero andante junto a su compañero Sancho Panza.", "Miguel de Cervantes"],
@@ -48,6 +48,70 @@ const books = [
     [8, "El mundo de Sofía", "Filosofia", 60, "Una joven recibe misteriosas lecciones que la introducen en la historia de la filosofía occidental.", "Jostein Gaarder"],
     [9, "Hábitos atómicos", "Desarrollo personal", 58, "Una guía práctica sobre cómo los pequeños cambios y hábitos diarios pueden producir grandes resultados.", "James Clear"]
 ];
+
+// NUEVO: clase para administrar el catálogo mediante operaciones CRUD.
+class CatalogoLibros {
+    constructor(lista) {
+        this.lista = lista;
+    }
+
+    insertar(libro) {
+        this.lista.push(libro);
+        this.guardar();
+    }
+
+    buscar(texto = "") {
+        const termino = texto.toLowerCase().trim();
+        return this.lista.filter(function (libro) {
+            return libro[1].toLowerCase().includes(termino) ||
+                libro[4].toLowerCase().includes(termino) ||
+                libro[5].toLowerCase().includes(termino);
+        });
+    }
+
+    editar(id, datos) {
+        const posicion = this.lista.findIndex(function (libro) {
+            return libro[0] === Number(id);
+        });
+        if (posicion === -1) return false;
+        this.lista[posicion] = [Number(id), datos.titulo, datos.categoria,
+            datos.precio, datos.descripcion, datos.autor];
+        this.guardar();
+        return true;
+    }
+
+    eliminar(id) {
+        const posicion = this.lista.findIndex(function (libro) {
+            return libro[0] === Number(id);
+        });
+        if (posicion === -1) return false;
+        this.lista.splice(posicion, 1);
+        this.guardar();
+        return true;
+    }
+
+    mostrar() {
+        return this.lista;
+    }
+
+    ordenar(tipo) {
+        if (tipo === "title") {
+            this.lista.sort((a, b) => a[1].localeCompare(b[1], "es"));
+        } else if (tipo === "priceAsc") {
+            this.lista.sort((a, b) => a[3] - b[3]);
+        } else if (tipo === "priceDesc") {
+            this.lista.sort((a, b) => b[3] - a[3]);
+        }
+        this.guardar();
+        return this.lista;
+    }
+
+    guardar() {
+        localStorage.setItem("librosVirtuales", JSON.stringify(this.lista));
+    }
+}
+
+const catalogo = new CatalogoLibros(books);
 
 // Arreglo unidimensional para guardar los libros seleccionados.
 const basket = [];
@@ -74,7 +138,7 @@ function showBooks(bookList) {
 
         card.innerHTML = `
             <div class="bookCover">
-                <img src="${imagePaths.catalogo[book[0]]}" alt="Portada de ${book[1]}">
+                <img src="${imagePaths.catalogo[book[0]] || imagePaths.catalogo[1]}" alt="Portada de ${book[1]}">
             </div>
             <span class="bookCategory">${book[2].toUpperCase()}</span>
             <h3>${book[1]}</h3>
@@ -101,16 +165,8 @@ function filterBooks() {
     const searchText = bookSearch.value.toLowerCase().trim();
     const category = categoryFilter.value;
 
-    const filteredBooks = books.filter(function (book) {
-        const matchesText =
-            book[1].toLowerCase().includes(searchText) ||
-            book[4].toLowerCase().includes(searchText) ||
-            book[5].toLowerCase().includes(searchText);
-
-        const matchesCategory =
-            category === "todos" || book[2] === category;
-
-        return matchesText && matchesCategory;
+    const filteredBooks = catalogo.buscar(searchText).filter(function (book) {
+        return category === "todos" || book[2] === category;
     });
 
     showBooks(filteredBooks);
@@ -315,7 +371,130 @@ document.getElementById("finishSelection")
         }
     });
 
+// NUEVO: funciones de administración del catálogo.
+const bookAdminForm = document.getElementById("bookAdminForm");
+const adminBookList = document.getElementById("adminBookList");
+const adminFeedback = document.getElementById("adminFeedback");
+const adminBookId = document.getElementById("adminBookId");
+const adminSort = document.getElementById("adminSort");
+
+function renderAdminBooks() {
+    adminBookList.textContent = "";
+
+    catalogo.mostrar().forEach(function (book) {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${book[0]}</td>
+            <td>${book[1]}</td>
+            <td>${book[5]}</td>
+            <td>${book[2]}</td>
+            <td>S/ ${Number(book[3]).toFixed(2)}</td>
+            <td class="adminActions">
+                <button type="button" class="secondaryButton" data-edit-book="${book[0]}">Editar</button>
+                <button type="button" class="adminDeleteButton" data-delete-book="${book[0]}">Eliminar</button>
+            </td>`;
+        adminBookList.appendChild(row);
+    });
+
+    if (catalogo.mostrar().length === 0) {
+        adminBookList.innerHTML = '<tr><td colspan="6">No hay libros registrados.</td></tr>';
+    }
+}
+
+function resetAdminForm() {
+    bookAdminForm.reset();
+    adminBookId.value = "";
+    document.getElementById("saveBookButton").textContent = "Agregar libro";
+    document.getElementById("cancelEditButton").hidden = true;
+}
+
+bookAdminForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const datos = {
+        titulo: document.getElementById("adminTitle").value.trim(),
+        autor: document.getElementById("adminAuthor").value.trim(),
+        categoria: document.getElementById("adminCategory").value,
+        precio: Number(document.getElementById("adminPrice").value),
+        descripcion: document.getElementById("adminDescription").value.trim()
+    };
+
+    if (!datos.titulo || !datos.autor || !datos.descripcion ||
+        !Number.isFinite(datos.precio) || datos.precio <= 0) {
+        adminFeedback.textContent = "Completa todos los campos con datos válidos.";
+        return;
+    }
+
+    if (adminBookId.value) {
+        catalogo.editar(adminBookId.value, datos);
+        adminFeedback.textContent = "Libro actualizado correctamente.";
+    } else {
+        const nuevoId = books.length
+            ? Math.max(...books.map(function (book) { return Number(book[0]); })) + 1
+            : 1;
+        catalogo.insertar([nuevoId, datos.titulo, datos.categoria,
+            datos.precio, datos.descripcion, datos.autor]);
+        adminFeedback.textContent = "Libro agregado correctamente.";
+    }
+
+    resetAdminForm();
+    filterBooks();
+    renderAdminBooks();
+});
+
+adminBookList.addEventListener("click", function (event) {
+    const editButton = event.target.closest("[data-edit-book]");
+    const deleteButton = event.target.closest("[data-delete-book]");
+
+    if (editButton) {
+        const book = books.find(function (item) {
+            return item[0] === Number(editButton.dataset.editBook);
+        });
+        if (!book) return;
+
+        adminBookId.value = book[0];
+        document.getElementById("adminTitle").value = book[1];
+        document.getElementById("adminCategory").value = book[2];
+        document.getElementById("adminPrice").value = book[3];
+        document.getElementById("adminDescription").value = book[4];
+        document.getElementById("adminAuthor").value = book[5];
+        document.getElementById("saveBookButton").textContent = "Guardar cambios";
+        document.getElementById("cancelEditButton").hidden = false;
+        document.getElementById("adminTitle").focus();
+    }
+
+    if (deleteButton) {
+        const id = Number(deleteButton.dataset.deleteBook);
+        const book = books.find(function (item) { return item[0] === id; });
+        if (book && confirm(`¿Deseas eliminar "${book[1]}" del catálogo?`)) {
+            catalogo.eliminar(id);
+            const basketIndex = basket.findIndex(function (item) { return item[0] === id; });
+            if (basketIndex !== -1) basket.splice(basketIndex, 1);
+            renderBasket();
+            filterBooks();
+            renderAdminBooks();
+            adminFeedback.textContent = "Libro eliminado del catálogo.";
+            if (Number(adminBookId.value) === id) resetAdminForm();
+        }
+    }
+});
+
+document.getElementById("cancelEditButton").addEventListener("click", resetAdminForm);
+
+adminSort.addEventListener("change", function () {
+    if (adminSort.value === "original") {
+        // El orden original corresponde al ID de registro.
+        books.sort(function (a, b) { return a[0] - b[0]; });
+        catalogo.guardar();
+    } else {
+        catalogo.ordenar(adminSort.value);
+    }
+    filterBooks();
+    renderAdminBooks();
+});
+
 // Iniciar la página.
 showBooks(books);
 showFeaturedCount();
 renderBasket();
+renderAdminBooks();

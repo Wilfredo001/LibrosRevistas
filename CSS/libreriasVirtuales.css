@@ -702,3 +702,160 @@ footer {
         flex-wrap: wrap;
     }
 }
+
+/* NUEVO: estilos aislados para la administración del catálogo. */
+.adminSection {
+    background: #f5f1eb;
+    border-radius: 12px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.adminForm {
+    background: #fff;
+    border: 1px solid #eadfd2;
+    border-radius: 10px;
+    padding: 22px;
+    margin-top: 22px;
+}
+
+.adminFields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.adminFields > div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.adminFields label,
+.adminListHeading label {
+    color: #30231d;
+    font-weight: 600;
+}
+
+.adminFields input,
+.adminFields select,
+.adminFields textarea,
+.adminListHeading select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbb9a8;
+    border-radius: 6px;
+    background: #fff;
+    color: #30231d;
+    font: inherit;
+}
+
+.adminFields textarea {
+    resize: vertical;
+}
+
+.adminDescriptionField {
+    grid-column: 1 / -1;
+}
+
+.adminButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 17px;
+}
+
+.adminFeedback {
+    min-height: 20px;
+    margin: 12px 0 0;
+    color: #365b3c;
+}
+
+.adminListHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 28px 0 12px;
+}
+
+.adminListHeading h3 {
+    margin: 0;
+    color: #30231d;
+}
+
+.adminListHeading > div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.adminListHeading select {
+    width: auto;
+}
+
+.adminTableWrap {
+    width: 100%;
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #eadfd2;
+    border-radius: 8px;
+}
+
+.adminTable {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    color: #30231d;
+}
+
+.adminTable th,
+.adminTable td {
+    padding: 12px;
+    border-bottom: 1px solid #eadfd2;
+    text-align: left;
+}
+
+.adminTable th {
+    background: #eadfd2;
+}
+
+.adminActions {
+    white-space: nowrap;
+}
+
+.adminActions button {
+    margin: 2px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+
+.adminDeleteButton {
+    border: 0;
+    border-radius: 5px;
+    padding: 8px 11px;
+    background: #8b3028;
+    color: #fff;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .adminFields {
+        grid-template-columns: 1fr;
+    }
+
+    .adminDescriptionField {
+        grid-column: auto;
+    }
+
+    .adminListHeading,
+    .adminListHeading > div {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .adminListHeading select {
+        width: 100%;
+    }
+}

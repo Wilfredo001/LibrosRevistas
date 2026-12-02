@@ -131,6 +131,74 @@
             </div>
         </section>
 
+        <!-- NUEVO: Administración del catálogo (CRUD) -->
+        <section class="adminSection sectionWrap" id="administrarCatalogo">
+            <div class="sectionHeading">
+                <div>
+                    <p class="eyebrow">GESTIÓN DE CONTENIDO</p>
+                    <h2>Administrar catálogo</h2>
+                </div>
+                <p>Registra, busca, edita, elimina y ordena los libros del catálogo.</p>
+            </div>
+
+            <form class="adminForm" id="bookAdminForm">
+                <input type="hidden" id="adminBookId">
+                <div class="adminFields">
+                    <div>
+                        <label for="adminTitle">Título</label>
+                        <input type="text" id="adminTitle" required maxlength="100" placeholder="Nombre del libro">
+                    </div>
+                    <div>
+                        <label for="adminAuthor">Autor</label>
+                        <input type="text" id="adminAuthor" required maxlength="100" placeholder="Nombre del autor">
+                    </div>
+                    <div>
+                        <label for="adminCategory">Categoría</label>
+                        <select id="adminCategory" required>
+                            <option value="Novela">Novela</option>
+                            <option value="Historia">Historia</option>
+                            <option value="Filosofia">Filosofía</option>
+                            <option value="Desarrollo personal">Desarrollo personal</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="adminPrice">Precio (S/)</label>
+                        <input type="number" id="adminPrice" min="0.01" step="0.01" required placeholder="0.00">
+                    </div>
+                    <div class="adminDescriptionField">
+                        <label for="adminDescription">Descripción</label>
+                        <textarea id="adminDescription" rows="3" required maxlength="500" placeholder="Descripción del libro"></textarea>
+                    </div>
+                </div>
+                <div class="adminButtons">
+                    <button class="mainButton" type="submit" id="saveBookButton">Agregar libro</button>
+                    <button class="secondaryButton" type="button" id="cancelEditButton" hidden>Cancelar edición</button>
+                </div>
+                <p class="adminFeedback" id="adminFeedback" aria-live="polite"></p>
+            </form>
+
+            <div class="adminListHeading">
+                <h3>Libros registrados</h3>
+                <div>
+                    <label for="adminSort">Ordenar por</label>
+                    <select id="adminSort">
+                        <option value="original">Orden original</option>
+                        <option value="title">Título (A-Z)</option>
+                        <option value="priceAsc">Precio: menor a mayor</option>
+                        <option value="priceDesc">Precio: mayor a menor</option>
+                    </select>
+                </div>
+            </div>
+            <div class="adminTableWrap">
+                <table class="adminTable">
+                    <thead>
+                        <tr><th>ID</th><th>Libro</th><th>Autor</th><th>Categoría</th><th>Precio</th><th>Acciones</th></tr>
+                    </thead>
+                    <tbody id="adminBookList"></tbody>
+                </table>
+            </div>
+        </section>
+
         <section class="basketSection sectionWrap">
             <div class="basketIntro">
                 <p class="eyebrow">TU SELECCIÓN</p>
